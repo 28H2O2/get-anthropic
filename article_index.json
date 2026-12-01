@@ -1,4 +1,53 @@
 {
+  "https://www.anthropic.com/research/server-firmware-vulnerability": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-01",
+    "source": "red_team",
+    "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+    "sitemap_lastmod": "2026-11-30",
+    "date": "2026-11-30",
+    "metadata_checked_at": "2026-12-01T20:01:28+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines. In early September, we used an unreleased, internal research model to analyze the networking code in EDK II, an open-source project that underpins most server firmware, and identified a security flaw, CVE-2026-97631 . Our team reproduced the vulnerability on reference firmware in a controlled lab environment and confirmed code execution using a test harness. Alongside these findings, Claude developed a patch, which our team verified and shared with EDK II’s maintainers during the disclosure process.",
+    "title_zh": "查找并修复服务器固件中存在18年的漏洞",
+    "summary_zh": "通过使用内部研究模型，我们发现并帮助修补了EDK II中存在18年的漏洞，EDK II是支持大多数服务器固件的开源项目。在这里，我们解释了这个漏洞是如何工作的，谁可以利用它，以及为什么修复可能需要几个月才能到达部署的机器。在9月初，我们使用了一个未发布的内部研究模型来分析EDK II中的网络代码，EDK II是一个支持大多数服务器固件的开源项目，并发现了一个安全漏洞，CVE-2026-97631。我们的团队在受控实验室环境中重现了参考固件上的漏洞，并使用测试工具确认了代码执行。除了这些发现之外，Claude 还开发了一个补丁，我们的团队在披露过程中验证了该补丁并与EDK II的维护人员共享。",
+    "summary_updated_at": "2026-12-01T20:01:28+08:00"
+  },
+  "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-01",
+    "source": "claude_blog",
+    "title": "Claude projects now in beta on Team and Enterprise plans",
+    "date": "2026-11-30",
+    "metadata_checked_at": "2026-12-01T20:01:28+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code. We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code. Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place. Claude projects work on the web and in the desktop and mobile apps, so you can steer any thread from your computer or phone.",
+    "title_zh": "Claude 项目现在处于团队和企业计划的测试阶段",
+    "summary_zh": "Claude 项目处于团队和企业计划的测试阶段，因此成员可以使用 Claude 运行更大的项目，从研究和文档到代码。我们将重新设计的项目体验 (在新选项卡中打开) 引入团队和企业计划。每个项目都会为您提供一次对话，否则您将需要进行几次聊天，从研究和文档到代码。发送 Claude 每一个询问和修复，因为它涉及到你，它排序每一个到自己的线程 (在新选项卡中打开)，并并行运行它们。新的工作建立在项目已经知道的基础上，所以你做出的决定会继续下去。你看到什么完成了，什么需要你在一个地方。Claude 项目可在web、桌面和移动应用程序中运行，因此您可以从计算机或手机引导任何线程。",
+    "summary_updated_at": "2026-12-01T20:01:28+08:00"
+  },
+  "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-01",
+    "source": "claude_blog",
+    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+    "date": "2026-11-30",
+    "metadata_checked_at": "2026-12-01T20:01:28+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US). Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+    "title_zh": "经过验证的美国公共部门网络防御者现在可以使用AWS GovCloud中的 Claude Mythos查找并修复隐藏的漏洞",
+    "summary_zh": "经过验证的公共部门安全团队现在可以使用AWS GovCloud (美国) 中提供的 Claude Mythos 5.2、 Opus 5.5和 Sonnet 5.5进行网络防御。经过验证的美国公共部门安全团队现在可以使用AWS GovCloud (美国) 中提供的 Claude Mythos 5.2、 Opus 5.5和 Sonnet 5.5进行网络防御。",
+    "summary_updated_at": "2026-12-01T20:01:28+08:00"
+  },
   "https://www.anthropic.com/research/migrating-api-to-rust": {
     "summary_status": "ready",
     "processed": true,
@@ -57,7 +106,7 @@
     "first_seen_at": "2026-11-24",
     "source": "anthropic_research",
     "title": "Working with AI",
-    "sitemap_lastmod": "2026-11-23",
+    "sitemap_lastmod": "2026-11-30",
     "date": "2026-11-23",
     "metadata_checked_at": "2026-11-24T15:01:36+08:00",
     "date_precision": "day",
@@ -3335,7 +3384,7 @@
     "date_verified": false,
     "date_precision": "day",
     "aliases": [],
-    "sitemap_lastmod": "2026-10-23"
+    "sitemap_lastmod": "2026-11-30"
   },
   "https://platform.claude.com/cookbook/capabilities-content-moderation-guide": {
     "title": "Content policy enforcement with Claude | Claude Cookbook",
@@ -4513,6 +4562,19 @@
     "date_verified": true,
     "fetch_status": "ok",
     "aliases": []
+  },
+  "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds": {
+    "summary_status": "pending",
+    "processed": false,
+    "first_seen_at": "2026-12-01",
+    "source": "claude_blog",
+    "title": "Using Claude in marketing operations for reporting and campaign building",
+    "date": "2026-07-08",
+    "metadata_checked_at": "2026-12-01T20:01:28+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "How the marketing operations team at Anthropic uses Claude to automate marketing reporting and marketing campaign builds. Ian Chan and Annabel Custer, in marketing operations at Anthropic, share how they automate work their team used to do by hand across multiple platforms."
   },
   "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds": {
     "summary_status": "pending",
