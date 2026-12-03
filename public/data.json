@@ -1,11 +1,64 @@
 {
-  "generated_at": "2026-12-03",
-  "generated_at_iso": "2026-12-03T02:24:16+08:00",
+  "generated_at": "2026-12-04",
+  "generated_at_iso": "2026-12-04T06:14:35+08:00",
   "lookback_days": 30,
   "digests": [
     {
+      "date": "2026-12-03",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/research/2026-midterms",
+          "title_en": "Looking back on the 2026 midterms",
+          "title_zh": "回顾2026中期",
+          "summary_zh": "我们来看看人们在美国2026期中考试期间是如何使用 Claude 的。在选举日，我们中约有10% 人 Claude.ai对话涉及政治，大多数选举对话都涉及用户寻求信息。在2026美国中期选举中使用 Claude 的人数比以前任何一次美国大选都多。在选举日，我们中大约有10% 人 Claude.ai对话涉及广泛定义的政治，并且有5% 以上专门涉及选举或投票。在这篇文章中，我们来看看人们问了什么，以及随着选举日的临近，情况发生了怎样的变化。大多数人来 Claude 获取信息，例如如何注册投票或候选人在某个问题上的立场，而不是要求它为他们做出选择。",
+          "summary_en": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information. More people used Claude during the 2026 US midterms than during any previous US election. On Election Day, about 10% of US Claude.ai conversations touched on politics, broadly defined, and more than 5% were specifically about elections or voting. In this post, we look at what people asked and how that changed as Election Day approached. Most people came to Claude for information, such as how to register to vote or where candidates stood on an issue, rather than asking it to make a choice for them.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-03",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+          "title_en": "Understanding the business value of Claude Code",
+          "title_zh": "了解 Claude 代码的商业价值",
+          "summary_zh": "了解四个组织如何衡量 Claude 代码在整个软件开发生命周期中的价值，以及有关时间节省、交付和代码现代化的调查结果。我们分享了由 Anthropic赞助的IDC研究的结果，该研究涉及四家企业如何在软件开发生命周期中使用 Claude 代码以及它们实现的价值。",
+          "summary_en": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization. We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-03",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://www.anthropic.com/research/honeytokens",
+          "title_en": "Containing AI agents with honeytokens",
+          "title_zh": "包含带有honeytokens的AI代理",
+          "summary_zh": "我们展示了honeytokens如何与推理挂钩相结合，可以检测和阻止超出其范围或逃离其沙箱的代理。随着人工智能模型变得越来越智能，并集成到基本操作中，将它们保持在分配的任务范围内变得更加困难和重要。就像更广泛的软件安全一样，针对行为不当的人工智能的最强有力的防御措施是将保护层和回退层结合起来。添加到此防御列表中的一种简单有效的技术是honeytokens-可以放置在敏感工作负载附近并进行监视以检测未经授权的活动的小数据。",
+          "summary_en": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes. As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens —small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.",
+          "summary_status": "ready",
+          "source": "Red Team",
+          "source_key": "red_team",
+          "date": "2026-12-03",
+          "date_precision": "day"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "articles": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "title_en": "Joint statement on transition to post-quantum cryptography",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "summary_zh": "Anthropic 是一家人工智能安全和研究公司，致力于构建可靠、可解释和可操纵的人工智能系统。来自亚马逊、 Anthropic, 苹果、Cloudflare、谷歌、微软、 OpenAI}, 和甲骨文的联合声明: 我们强烈支持美国政府发布的指导意见，敦促组织迁移到国家标准与技术研究院 (NIST) 后量子密码学 (PQC) 标准中的算法，并尽快加快迁移。我们正致力于支持各组织和政府在全网范围内推动这一变革的落地实施。",
+          "summary_en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
+          "summary_status": "ready",
+          "source": "Anthropic News",
+          "source_key": "anthropic_news",
+          "date": "2026-12-02",
+          "date_precision": "day"
+        },
         {
           "url": "https://www.anthropic.com/research/wellbeing-ai-use",
           "title_en": "Wellbeing and AI use: a study of 2,000 Claude users",
@@ -674,6 +727,13 @@
   ],
   "all_urls": {
     "anthropic_news": [
+      {
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "desc": "Anthropic 官方新闻与产品公告",
+        "date": "2026-12-02",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/news/ipo-close",
         "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -2693,6 +2753,13 @@
     ],
     "anthropic_research": [
       {
+        "url": "https://www.anthropic.com/research/2026-midterms",
+        "title": "Looking back on the 2026 midterms",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-03",
+        "date_precision": "day"
+      },
+      {
         "url": "https://www.anthropic.com/research/wellbeing-ai-use",
         "title": "Wellbeing and AI use: a study of 2,000 Claude users",
         "desc": "Anthropic 研究论文与技术博客",
@@ -4622,6 +4689,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+        "title": "Interpretability team priorities update",
+        "desc": "Transformer 可解释性研究（Anthropic Circuits 团队）",
+        "date": "2026",
+        "date_precision": "year"
+      },
+      {
         "url": "https://transformer-circuits.pub/2026/october-update/index.html",
         "title": "Circuits Updates â October 2026",
         "desc": "Transformer 可解释性研究（Anthropic Circuits 团队）",
@@ -4959,6 +5033,13 @@
       }
     ],
     "red_team": [
+      {
+        "url": "https://www.anthropic.com/research/honeytokens",
+        "title": "Containing AI agents with honeytokens",
+        "desc": "Anthropic 红队安全研究（red.anthropic.com）",
+        "date": "2026-12-03",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/research/finding-logic-bugs",
         "title": "Finding logic bugs without general-purpose bug oracles",
@@ -5326,6 +5407,13 @@
     ],
     "claude_blog": [
       {
+        "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+        "title": "Understanding the business value of Claude Code",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-03",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
         "title": "Run Claude on premises via AWS AI Factories",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -5690,6 +5778,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://claude.dev/blog/claude-code-in-the-cloud",
+        "title": "Claude Code in the cloud: a field guide to cloud sessions / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-10-06",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build",
         "title": "We’re expanding the Claude Startups program to help founders build",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -5715,6 +5810,13 @@
         "title": "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK",
         "desc": "Claude 官方博客（面向用户与企业）",
         "date": "2026-10-05",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.dev/blog/getting-started-with-claude-code-mods",
+        "title": "Getting started with Claude Code mods / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-10-01",
         "date_precision": "day"
       },
       {
@@ -5746,6 +5848,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://claude.dev/blog/building-with-claude-sonnet-5-5",
+        "title": "Building with Claude Sonnet 5.5 / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-09-28",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing",
         "title": "Automating eval design and hillclimbing with Claude / claude.dev Blog",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -5762,6 +5871,13 @@
       {
         "url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
         "title": "What a task costs on Opus 5.5 / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-09-25",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.dev/blog/spending-your-effort",
+        "title": "Using Claude Code: Spending your effort / claude.dev Blog",
         "desc": "Claude 官方博客（面向用户与企业）",
         "date": "2026-09-25",
         "date_precision": "day"
@@ -5788,6 +5904,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://claude.dev/blog/how-we-made-claude-ai-faster",
+        "title": "How we made claude.ai 3x faster in two weeks / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-09-23",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
         "title": "How to prepare for AI-driven code modernization projects",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -5806,6 +5929,13 @@
         "title": "Claude Marketplace: plugins and connectors, products and agents, and service partners",
         "desc": "Claude 官方博客（面向用户与企业）",
         "date": "2026-09-23",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
+        "title": "Getting the most out of Opus 5.5 in Claude and Claude Code / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-09-22",
         "date_precision": "day"
       },
       {
@@ -6131,6 +6261,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+        "title": "The new rules of context engineering for Claude 5 generation models / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-07-24",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
         "title": "How the product designer who built Claude Design uses it",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -6439,6 +6576,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills",
+        "title": "Lessons from building Claude Code: How we use skills / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-06-03",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org",
         "title": "Running an AI-native engineering org",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -6457,6 +6601,13 @@
         "title": "Best practices for getting started with Claude Cowork",
         "desc": "Claude 官方博客（面向用户与企业）",
         "date": "2026-06-03",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
+        "title": "A harness for every task: dynamic workflows in Claude Code / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-06-02",
         "date_precision": "day"
       },
       {
@@ -6513,6 +6664,13 @@
         "title": "Claude now works with more security and compliance tools",
         "desc": "Claude 官方博客（面向用户与企业）",
         "date": "2026-05-21",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html",
+        "title": "Using Claude Code: The unreasonable effectiveness of HTML / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-05-20",
         "date_precision": "day"
       },
       {
@@ -6621,6 +6779,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything",
+        "title": "Lessons from building Claude Code: Prompt caching is everything / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-04-30",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
         "title": "How Kepler built verifiable AI for financial services with Claude",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -6723,6 +6888,13 @@
         "title": "Redesigning Claude Code on desktop for parallel agents",
         "desc": "Claude 官方博客（面向用户与企业）",
         "date": "2026-04-14",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.dev/blog/seeing-like-an-agent",
+        "title": "Seeing like an agent: how we design tools in Claude Code / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-04-10",
         "date_precision": "day"
       },
       {
@@ -9439,60 +9611,60 @@
   ],
   "health": {
     "status": "ok",
-    "last_success_at": "2026-12-03T02:24:06+08:00",
+    "last_success_at": "2026-12-04T06:14:05+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
-        "discovered": 274,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "discovered": 275,
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
-        "discovered": 220,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "discovered": 222,
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 100,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
-        "discovered": 53,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "discovered": 54,
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 300,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "discovered": 321,
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 62,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-03T02:24:06+08:00",
+        "last_success_at": "2026-12-04T06:14:05+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 49,
-      "ready": 49,
+      "total": 53,
+      "ready": 53,
       "pending": 0,
       "failed": 0,
       "ratio": 1.0
