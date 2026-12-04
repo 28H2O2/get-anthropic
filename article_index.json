@@ -14,7 +14,8 @@
     "summary_en": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes. As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens —small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.",
     "title_zh": "包含带有honeytokens的AI代理",
     "summary_zh": "我们展示了honeytokens如何与推理挂钩相结合，可以检测和阻止超出其范围或逃离其沙箱的代理。随着人工智能模型变得越来越智能，并集成到基本操作中，将它们保持在分配的任务范围内变得更加困难和重要。就像更广泛的软件安全一样，针对行为不当的人工智能的最强有力的防御措施是将保护层和回退层结合起来。添加到此防御列表中的一种简单有效的技术是honeytokens-可以放置在敏感工作负载附近并进行监视以检测未经授权的活动的小数据。",
-    "summary_updated_at": "2026-12-04T06:14:05+08:00"
+    "summary_updated_at": "2026-12-04T06:14:05+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/2026-midterms": {
     "summary_status": "ready",
@@ -31,7 +32,8 @@
     "summary_en": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information. More people used Claude during the 2026 US midterms than during any previous US election. On Election Day, about 10% of US Claude.ai conversations touched on politics, broadly defined, and more than 5% were specifically about elections or voting. In this post, we look at what people asked and how that changed as Election Day approached. Most people came to Claude for information, such as how to register to vote or where candidates stood on an issue, rather than asking it to make a choice for them.",
     "title_zh": "回顾2026中期",
     "summary_zh": "我们来看看人们在美国2026期中考试期间是如何使用 Claude 的。在选举日，我们中约有10% 人 Claude.ai对话涉及政治，大多数选举对话都涉及用户寻求信息。在2026美国中期选举中使用 Claude 的人数比以前任何一次美国大选都多。在选举日，我们中大约有10% 人 Claude.ai对话涉及广泛定义的政治，并且有5% 以上专门涉及选举或投票。在这篇文章中，我们来看看人们问了什么，以及随着选举日的临近，情况发生了怎样的变化。大多数人来 Claude 获取信息，例如如何注册投票或候选人在某个问题上的立场，而不是要求它为他们做出选择。",
-    "summary_updated_at": "2026-12-04T06:14:05+08:00"
+    "summary_updated_at": "2026-12-04T06:14:05+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
     "summary_status": "ready",
@@ -47,7 +49,8 @@
     "summary_en": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization. We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
     "title_zh": "了解 Claude 代码的商业价值",
     "summary_zh": "了解四个组织如何衡量 Claude 代码在整个软件开发生命周期中的价值，以及有关时间节省、交付和代码现代化的调查结果。我们分享了由 Anthropic赞助的IDC研究的结果，该研究涉及四家企业如何在软件开发生命周期中使用 Claude 代码以及它们实现的价值。",
-    "summary_updated_at": "2026-12-04T06:14:05+08:00"
+    "summary_updated_at": "2026-12-04T06:14:05+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/wellbeing-ai-use": {
     "summary_status": "ready",
@@ -100,7 +103,8 @@
     "summary_en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
     "title_zh": "关于向后量子密码学过渡的联合声明",
     "summary_zh": "Anthropic 是一家人工智能安全和研究公司，致力于构建可靠、可解释和可操纵的人工智能系统。来自亚马逊、 Anthropic, 苹果、Cloudflare、谷歌、微软、 OpenAI}, 和甲骨文的联合声明: 我们强烈支持美国政府发布的指导意见，敦促组织迁移到国家标准与技术研究院 (NIST) 后量子密码学 (PQC) 标准中的算法，并尽快加快迁移。我们正致力于支持各组织和政府在全网范围内推动这一变革的落地实施。",
-    "summary_updated_at": "2026-12-04T06:14:05+08:00"
+    "summary_updated_at": "2026-12-04T06:14:05+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories": {
     "summary_status": "ready",
@@ -1974,7 +1978,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Cloud sessions run Claude Code on a fresh VM for each task. Four real sessions, seven workflows that suit them, and how to connect GitHub without getting stuck. You probably run Claude Code in a terminal on your own laptop. That session depends on the laptop in three ways: A cloud session runs Claude Code on a machine of its own. Each task gets a fresh virtual machine with your repository cloned onto a new branch and your environment's setup already done. You can start one from claude.ai/code , the Claude mobile app , the Desktop app , your terminal , and Slack . You can then follow it from the browser, the mobile app, and Desktop. When the work is done, it sits on a branch you can turn into a pull request."
+    "summary_en": "Cloud sessions run Claude Code on a fresh VM for each task. Four real sessions, seven workflows that suit them, and how to connect GitHub without getting stuck. You probably run Claude Code in a terminal on your own laptop. That session depends on the laptop in three ways: A cloud session runs Claude Code on a machine of its own. Each task gets a fresh virtual machine with your repository cloned onto a new branch and your environment's setup already done. You can start one from claude.ai/code , the Claude mobile app , the Desktop app , your terminal , and Slack . You can then follow it from the browser, the mobile app, and Desktop. When the work is done, it sits on a branch you can turn into a pull request.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build": {
     "summary_status": "ready",
@@ -2108,7 +2113,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Mods are hooks that ship inside plugins and run inside your Claude Code session. Build one from an empty folder, then tour two larger mods. A mod is a small JavaScript or TypeScript file that runs inside your Claude Code session. It can watch what's happening, change what Claude Code does, or draw its own UI, in the terminal or the desktop app. You don't need to learn the API to try one. Run claude , then describe the mod you want. Allow hot reload when it asks, and the mod shows up when the turn ends. Claude Code already lets you change a lot about how it behaves: settings, permission rules, slash commands, skills and a status line. Mods go further: they can rewrite or replace what Claude Code does, and draw custom UI."
+    "summary_en": "Mods are hooks that ship inside plugins and run inside your Claude Code session. Build one from an empty folder, then tour two larger mods. A mod is a small JavaScript or TypeScript file that runs inside your Claude Code session. It can watch what's happening, change what Claude Code does, or draw its own UI, in the terminal or the desktop app. You don't need to learn the API to try one. Run claude , then describe the mod you want. Allow hot reload when it asks, and the mod shows up when the turn ends. Claude Code already lets you change a lot about how it behaves: settings, permission rules, slash commands, skills and a status line. Mods go further: they can rewrite or replace what Claude Code does, and draw custom UI.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/claude-code-mods": {
     "summary_status": "ready",
@@ -2262,7 +2268,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Claude Sonnet 5.5 is our second model in the Claude 5.5 family after Opus 5.5 . It's a clear upgrade over Sonnet 5 and is smarter, more efficient and 30% faster. The per-token price is unchanged and because Sonnet 5.5 typically needs far fewer tokens to do the same work, it costs up to 30% less for most work. Credit to @jkeatn for ideas related to code-to-painting and @IceSolst for the reference image. This guide is about building with the model. To try it, run this request as written: The loop reads each block by type because Sonnet 5.5 thinks by default, so a response can begin with a thinking block, and code that reads content[0].text breaks. In the Claude 5.5 family, Opus 5.5 is built for complex work requiring careful judgment."
+    "summary_en": "Claude Sonnet 5.5 is our second model in the Claude 5.5 family after Opus 5.5 . It's a clear upgrade over Sonnet 5 and is smarter, more efficient and 30% faster. The per-token price is unchanged and because Sonnet 5.5 typically needs far fewer tokens to do the same work, it costs up to 30% less for most work. Credit to @jkeatn for ideas related to code-to-painting and @IceSolst for the reference image. This guide is about building with the model. To try it, run this request as written: The loop reads each block by type because Sonnet 5.5 thinks by default, so a response can begin with a thinking block, and code that reads content[0].text breaks. In the Claude 5.5 family, Opus 5.5 is built for complex work requiring careful judgment.",
+    "aliases": []
   },
   "https://claude.dev/blog/automating-eval-design-and-hillclimbing": {
     "summary_status": "ready",
@@ -2346,7 +2353,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1. One of the best parts of our newest Claude models is how they respond to effort without breaking the prompt cache in Claude Code, but Iâve received a lot of questions on this from users. What is effort really, and when do you use which effort level? Why do we need effort at all? To answer this, I decided to do a deep dive into the evals and do my own tests of effort across normal work. At a high level, I found that effort was a great way of modulating how much verification and edgecase testing Claude did and how much of its own judgement it used."
+    "summary_en": "What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1. One of the best parts of our newest Claude models is how they respond to effort without breaking the prompt cache in Claude Code, but Iâve received a lot of questions on this from users. What is effort really, and when do you use which effort level? Why do we need effort at all? To answer this, I decided to do a deep dive into the evals and do my own tests of effort across normal work. At a high level, I found that effort was a great way of modulating how much verification and edgecase testing Claude did and how much of its own judgement it used.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/build-plugins-for-claude": {
     "summary_status": "ready",
@@ -2452,7 +2460,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Inside our performance sprint: the benchmarks Claude built, the loop each Slack thread ran, and the guardrails that let us ship 3,000 changes safely. This August, we made the core user experience of claude.ai and the Claude desktop app about 3x faster in a two-week sprint. Users had been telling us it was slow, and they were right. We ran everything from a single Slack channel, with Claude in every thread. We focused on four journeys that make up 95% of user activity. At the 75th percentile, time to a typeable page on a fresh load of claude.ai went from 3.1 seconds to 0.55, starting a new Claude Code session went from 0.8 seconds to 0.3, and loading a Claude Cowork cloud session went from 2.6 seconds to 0.73."
+    "summary_en": "Inside our performance sprint: the benchmarks Claude built, the loop each Slack thread ran, and the guardrails that let us ship 3,000 changes safely. This August, we made the core user experience of claude.ai and the Claude desktop app about 3x faster in a two-week sprint. Users had been telling us it was slow, and they were right. We ran everything from a single Slack channel, with Claude in every thread. We focused on four journeys that make up 95% of user activity. At the 75th percentile, time to a typeable page on a fresh load of claude.ai went from 3.1 seconds to 0.55, starting a new Claude Code session went from 0.8 seconds to 0.3, and loading a Claude Cowork cloud session went from 2.6 seconds to 0.73.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects": {
     "summary_status": "ready",
@@ -2522,7 +2531,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code. Opus 5.5 works well with the way you already use Claude. A few things behave differently, though: it works for longer on its own, it tells you plainly what it did, and it thinks before every reply. This guide covers how to work with Opus 5.5 in Claude apps and Claude Code , including how to prompt the model, steer a long run, and check your results. What to do. Give the whole task in one message. Name the finish line, like âthe tests passâ or âevery endpoint is migrated.â Then let it cook. Why it matters on Opus 5.5. Opus 5.5 keeps going on long, multi-part work better than Opus 5 did."
+    "summary_en": "How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code. Opus 5.5 works well with the way you already use Claude. A few things behave differently, though: it works for longer on its own, it tells you plainly what it did, and it thinks before every reply. This guide covers how to work with Opus 5.5 in Claude apps and Claude Code , including how to prompt the model, steer a long run, and check your results. What to do. Give the whole task in one message. Name the finish line, like âthe tests passâ or âevery endpoint is migrated.â Then let it cook. Why it matters on Opus 5.5. Opus 5.5 keeps going on long, multi-part work better than Opus 5 did.",
+    "aliases": []
   },
   "https://www.anthropic.com/news/accenture-embedded-evaluation": {
     "title": "Partnering with Accenture on embedded evaluation",
@@ -4127,7 +4137,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents. Iâve written previously about how to best prompt the newest generation of Claude 5 models and work with them iteratively to discover what you want to build. But when you send a message to Claude, the prompt is only a small part of the context it gets. Much of your context is assembled from your system prompt, Skills, CLAUDE.md files, memory, and other sources. We call this context engineering , and it makes a big impact on the results you generate when using Claude Code or in building your own agents. Unlike a prompt, context is used generally across many requests, so it cannot be as specific."
+    "summary_en": "We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents. Iâve written previously about how to best prompt the newest generation of Claude 5 models and work with them iteratively to discover what you want to build. But when you send a message to Claude, the prompt is only a small part of the context it gets. Much of your context is assembled from your system prompt, Skills, CLAUDE.md files, memory, and other sources. We call this context engineering , and it makes a big impact on the results you generate when using Claude Code or in building your own agents. Unlike a prompt, context is used generally across many requests, so it cannot be as specific.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them": {
     "summary_status": "pending",
@@ -5122,7 +5133,7 @@
     "date_verified": false,
     "date_precision": "day",
     "aliases": [],
-    "sitemap_lastmod": "2026-10-14"
+    "sitemap_lastmod": "2026-12-03"
   },
   "https://claude.com/resources/articles/getting-started-with-loops": {
     "summary_status": "pending",
@@ -5919,7 +5930,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "What we learned building and scaling hundreds of skills internally at Anthropic. Skills have become one of the most used extension points in Claude Code . Theyâre flexible, easy to make, and easy to distribute. But this flexibility also makes it hard to know what works best. What type of skills are worth making? How do you structure a skill? When do you share them with others? We've been using skills in Claude Code extensively at Anthropic with hundreds of them in active use. These are the lessons we've learned about using skills to accelerate our development. Skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently."
+    "summary_en": "What we learned building and scaling hundreds of skills internally at Anthropic. Skills have become one of the most used extension points in Claude Code . Theyâre flexible, easy to make, and easy to distribute. But this flexibility also makes it hard to know what works best. What type of skills are worth making? How do you structure a skill? When do you share them with others? We've been using skills in Claude Code extensively at Anthropic with hundreds of them in active use. These are the lessons we've learned about using skills to accelerate our development. Skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/running-an-ai-native-engineering-org": {
     "summary_status": "pending",
@@ -6032,7 +6044,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Claude Code can now write and orchestrate its own multi-agent harness on the fly. Here's how dynamic workflows work, and the patterns that get the most out of them. Last week, we released dynamic workflows in Claude Code. Claude can now write its own harness on the fly, custom-built for the task at hand. While the default Claude Code harness is built for coding, it is also useful for many other types of tasks because, as it turns out, many tasks resemble coding tasks. But there are certain classes of tasks where we have had to build custom harnesses on top of Claude Code to achieve peak performance such as Research , security analysis , agent teams , or Code Review ."
+    "summary_en": "Claude Code can now write and orchestrate its own multi-agent harness on the fly. Here's how dynamic workflows work, and the patterns that get the most out of them. Last week, we released dynamic workflows in Claude Code. Claude can now write its own harness on the fly, custom-built for the task at hand. While the default Claude Code harness is built for coding, it is also useful for many other types of tasks because, as it turns out, many tasks resemble coding tasks. But there are certain classes of tasks where we have had to build custom harnesses on top of Claude Code to achieve peak performance such as Research , security analysis , agent teams , or Code Review .",
+    "aliases": []
   },
   "https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code": {
     "title": "A harness for every task: dynamic workflows in Claude Code",
@@ -6440,7 +6453,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "How and why members of the Claude Code team use HTML instead of Markdown to produce richer, more readable, and easily shareable outputs. Markdown has become the dominant file format used by agents to communicate with humans. Itâs simple, portable, has some rich text capability and is easy to edit. Claude has even gotten surprisingly good at using ASCII to make diagrams inside of Markdown files. But as agents have become more and more powerful, Iâve found that Markdown has become an increasingly restrictive format. Specifically, I find it difficult to read a Markdown file of more than a hundred lines; I want to use Claude to generate richer visualizations, color and diagrams; and I want to be able to share these outputs more easily."
+    "summary_en": "How and why members of the Claude Code team use HTML instead of Markdown to produce richer, more readable, and easily shareable outputs. Markdown has become the dominant file format used by agents to communicate with humans. Itâs simple, portable, has some rich text capability and is easy to edit. Claude has even gotten surprisingly good at using ASCII to make diagrams inside of Markdown files. But as agents have become more and more powerful, Iâve found that Markdown has become an increasingly restrictive format. Specifically, I find it difficult to read a Markdown file of more than a hundred lines; I want to use Claude to generate richer visualizations, color and diagrams; and I want to be able to share these outputs more easily.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book": {
     "summary_status": "pending",
@@ -7125,7 +7139,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Best practices for optimizing prompt caching in Claude Code, including how to most effectively structure your prompt, use tools, and layer on compaction. It is often said in engineering that \"cache rules everything around me\", and the same rule holds for agents. Long running agentic products like Claude Code are made feasible by prompt caching which allows us to reuse computation from previous roundtrips and significantly decrease latency and cost. At Claude Code, we build our entire harness around prompt caching. A high prompt cache hit rate decreases costs and helps us create more generous rate limits for our subscription plans, so we run alerts on our prompt cache hit rate and declare SEVs if they're too low."
+    "summary_en": "Best practices for optimizing prompt caching in Claude Code, including how to most effectively structure your prompt, use tools, and layer on compaction. It is often said in engineering that \"cache rules everything around me\", and the same rule holds for agents. Long running agentic products like Claude Code are made feasible by prompt caching which allows us to reuse computation from previous roundtrips and significantly decrease latency and cost. At Claude Code, we build our entire harness around prompt caching. A high prompt cache hit rate decreases costs and helps us create more generous rate limits for our subscription plans, so we run alerts on our prompt cache hit rate and declare SEVs if they're too low.",
+    "aliases": []
   },
   "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude": {
     "summary_status": "pending",
@@ -7774,7 +7789,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Learn how the Claude Code team designs, tests, and evolves tools by thinking from the model's point of view. One of the hardest parts about building an agent harness is constructing its tools. Claude acts completely through tool calling , but there are a number of ways tools can be constructed in the Claude API with primitives like bash , skills and code execution . (You can read more about programmatic tool calling on the Claude API in @RLanceMartin's new article ). So how do you design your agents' tools? Do you give it one general-purpose tool like bash or code execution? Or fifty specialized tools, one for each use case? To put yourself in the mind of the model, imagine being given a difficult math problem. What tools would you want in order to solve it?"
+    "summary_en": "Learn how the Claude Code team designs, tests, and evolves tools by thinking from the model's point of view. One of the hardest parts about building an agent harness is constructing its tools. Claude acts completely through tool calling , but there are a number of ways tools can be constructed in the Claude API with primitives like bash , skills and code execution . (You can read more about programmatic tool calling on the Claude API in @RLanceMartin's new article ). So how do you design your agents' tools? Do you give it one general-purpose tool like bash or code execution? Or fifty specialized tools, one for each use case? To put yourself in the mind of the model, imagine being given a difficult math problem. What tools would you want in order to solve it?",
+    "aliases": []
   },
   "https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense": {
     "summary_status": "pending",
@@ -9793,7 +9809,8 @@
     "date_precision": "year",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model cognition and generalization. Historically, the primary focus of Anthropic's interpretability team has been a long-term research agenda aimed at fully understanding the mechanisms of neural network models, by decomposing them into interpretable components and describing how these components interact to support behavior."
+    "summary_en": "We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model cognition and generalization. Historically, the primary focus of Anthropic's interpretability team has been a long-term research agenda aimed at fully understanding the mechanisms of neural network models, by decomposing them into interpretable components and describing how these components interact to support behavior.",
+    "aliases": []
   },
   "https://transformer-circuits.pub/2026/october-update/index.html": {
     "summary_status": "pending",
