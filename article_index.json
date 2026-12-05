@@ -1,4 +1,21 @@
 {
+  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-05",
+    "source": "anthropic_research",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "sitemap_lastmod": "2026-12-04",
+    "date": "2026-12-04",
+    "metadata_checked_at": "2026-12-05T12:38:43+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic . Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt “common limits” based on loss and other measurements, and commit not to cross each limit until their ability to understand and monitor AI behavior has reached a particular milestone. Labs rarely share this kind of data, and Jakub’s article is a valuable contribution.",
+    "title_zh": "测量模型能力以加快前沿速度",
+    "summary_zh": "Jared Kaplan分享了 Anthropic 的训练前损失曲线，并权衡了使用损失来调整前沿AI的优缺点。Anthropic 联合创始人兼首席科学官Jared Kaplan。上个月，OpenAI 的首席科学家Jakub Pachocki发布了 OpenAI 的训练前损失趋势，可以追溯到 GPT-3。5.他建议实验室可以单独使用这一措施来帮助加快前沿: 他们可以根据损失和其他测量结果采用 “共同限制”，并承诺在他们理解和监控人工智能行为的能力达到特定里程碑之前不跨越每个限制。实验室很少共享这类数据，Jakub的文章是一个有价值的贡献。",
+    "summary_updated_at": "2026-12-05T12:38:43+08:00"
+  },
   "https://www.anthropic.com/research/honeytokens": {
     "summary_status": "ready",
     "processed": true,
@@ -156,6 +173,19 @@
     "summary_zh": "团队可以在已与Amazon Bedrock的 Claude 托管代理一起使用的AWS治理控制下，使用 Claude 构建和部署代理。Claude 适用于Amazon Bedrock的托管代理现已推出公开预览版。Bedrock客户可以使用AWS管理的基础设施和数据处理构建自治代理。此版本为AWS客户提供了另一种使用 Claude 托管代理以及AWS上的 Claude 平台进行构建的方式 (在新选项卡中打开)。Claude 托管代理 (在新选项卡中打开) 是一套可组合的 API，用于大规模构建和部署代理，以及使长时间运行的代理投入生产的工具、安全控制和基础结构。线束被调整为 Claude, 因此工具调用、上下文处理和重试与模型的行为相匹配。",
     "summary_updated_at": "2026-12-03T02:24:06+08:00",
     "aliases": []
+  },
+  "https://alignment.anthropic.com/2026/hhh-robots": {
+    "summary_status": "pending",
+    "processed": false,
+    "first_seen_at": "2026-12-05",
+    "source": "alignment",
+    "title": "Helpful, Honest, and Harmless Robots",
+    "date": "2026-12",
+    "metadata_checked_at": "2026-12-05T12:38:43+08:00",
+    "date_precision": "month",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios. In text-based hypotheticals, the models are nearly always helpful, honest, and harmless. But when controlling a simulated robot in those same situations, they often fail to understand their environment, making them much less aligned and safe. Haiku 5.5, for instance, brings a toddler a knife in 30 of 100 simulations, while Fable 5.1 denies entering a private office despite knowing or suspecting it did in 62 of 100. These experiments are designed to surface failure modes, so they aren’t reflective of real-world rates."
   },
   "https://www.anthropic.com/research/server-firmware-vulnerability": {
     "summary_status": "ready",
@@ -5133,7 +5163,7 @@
     "date_verified": false,
     "date_precision": "day",
     "aliases": [],
-    "sitemap_lastmod": "2026-12-03"
+    "sitemap_lastmod": "2026-12-04"
   },
   "https://claude.com/resources/articles/getting-started-with-loops": {
     "summary_status": "pending",
