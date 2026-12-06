@@ -1,8 +1,25 @@
 {
-  "generated_at": "2026-12-05",
-  "generated_at_iso": "2026-12-05T12:39:03+08:00",
+  "generated_at": "2026-12-06",
+  "generated_at_iso": "2026-12-06T12:11:30+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-05",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+          "summary_zh": "我们正在与 OpenAI 发布一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布的模型时单独发现的弱点，以及为什么我们支持美国政府迅速转向后量子标准的呼吁。最近几个月，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术的弱点。这些弱点存在于其背后的数学原理之中，并且一直存在。这些发现不会影响NIST的后量子密码标准，也并非对公众构成直接威胁。",
+          "summary_en": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+          "summary_status": "ready",
+          "source": "Anthropic News",
+          "source_key": "anthropic_news",
+          "date": "2026-12-05",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "articles": [
@@ -670,51 +687,17 @@
           "date_precision": "day"
         }
       ]
-    },
-    {
-      "date": "2026-11-05",
-      "articles": [
-        {
-          "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-          "title_en": "How scientists use Claude",
-          "title_zh": "科学家如何使用 Claude",
-          "summary_zh": "在此报告中，我们使用隐私保护基础设施来研究 Claude, Claude 代码和 Claude 科学的科学使用。我们记录了科学领域和研究任务的使用情况如何变化，确定了解释这些使用模式的原因，并概述了人工智能如何加速研究的场景。Johannes Hermle *，Ben Jones *，Lukas Althoff *，Ryan Heller，Thomas Lyttelton，Carolyn Stein，Nathan Wilmers，Maxim Massenkoff，Peter McCrory科学被描述为 “无尽的边疆” (布什1945)。然而，历史上，我们探索这一前沿领域的速度一直受到一种稀缺资源的制约：即人类研究人员的时间与才能。",
-          "summary_en": "In this report, we use privacy-preserving infrastructure to study the scientific use of Claude, Claude Code, and Claude Science. We document how usage varies across scientific fields and research tasks, identify what explains these usage patterns, and outline scenarios for how AI could accelerate research. Johannes Hermle*, Ben Jones*, Lukas Althoff*, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, Peter McCrory Science has been described as an “endless frontier” (Bush 1945). But how fast we explore that frontier has historically been limited by a scarce resource: the time and talent of human researchers.",
-          "summary_status": "ready",
-          "source": "Anthropic Research",
-          "source_key": "anthropic_research",
-          "date": "2026-11-05",
-          "date_precision": "day"
-        },
-        {
-          "url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
-          "title_en": "More visibility and control over Claude Enterprise for security teams",
-          "title_zh": "提高安全团队对 Claude Enterprise的可见性和控制性",
-          "summary_zh": "Claude Enterprise具有新的安全和管理功能，包括安全中心、推理挂钩、集中式管理和其他访问控制。Claude Enterprise具有新的安全和管理功能，包括安全中心、通用推理挂钩、集中式管理和其他访问控制。若要查看 Claude 的设置方式，安全中心将显示贵组织的 Claude 设置与 Anthropic 的推荐配置的比较情况。要应用您的策略，推理挂钩会向您的数据安全工具发送提示和工具调用以进行检查。",
-          "summary_en": "Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls. Claude Enterprise has new security and admin features, including a security center, generally available inference hooks, centralized management, and additional access controls. To see how Claude is set up, the security center shows how your organization’s Claude settings compare with Anthropic’s recommended configuration. To apply your policies, inference hooks send prompts and tool calls to your data security tools for a check.",
-          "summary_status": "ready",
-          "source": "Claude Blog",
-          "source_key": "claude_blog",
-          "date": "2026-11-05",
-          "date_precision": "day"
-        },
-        {
-          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-          "title_en": "Introducing Personal Finance in Claude",
-          "title_zh": "Claude 个人理财介绍",
-          "summary_zh": "询问 Claude 有关您的资金的信息，并从您连接的帐户中获得直接答案。获取有关您的资金的答案不再意味着打开每个银行应用程序并自己进行数学运算。通过 Claude中的个人理财，您可以安全地连接您的银行和卡帐户，并用您自己的话询问。Access是只读的，个人理财不能移动、管理或投资你的钱。Claude 从您的余额和交易中以日常语言为您提供答案，并解释您熟悉的任何术语。与 Claude 的其余部分一样，Personal Finance没有广告或赞助推荐，也不提供自己的信用卡，贷款或储蓄账户，因此您的金钱问题可以得到直接答案。",
-          "summary_en": "Ask Claude about your money and get straight answers from the accounts you connect. Getting answers about your money no longer means opening every banking app and doing the math yourself. With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words. Access is read-only, and Personal Finance can’t move, manage, or invest your money. Claude gives you answers in everyday language, from your balances and transactions, and explains any term that's new to you. Like the rest of Claude , Personal Finance has no ads or sponsored recommendations, and it doesn’t offer credit cards, loans, or savings accounts of its own, so your money questions get a straight answer.",
-          "summary_status": "ready",
-          "source": "Claude Blog",
-          "source_key": "claude_blog",
-          "date": "2026-11-05",
-          "date_precision": "day"
-        }
-      ]
     }
   ],
   "all_urls": {
     "anthropic_news": [
+      {
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "desc": "Anthropic 官方新闻与产品公告",
+        "date": "2026-12-05",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
         "title": "Joint statement on transition to post-quantum cryptography",
@@ -9613,60 +9596,60 @@
   ],
   "health": {
     "status": "ok",
-    "last_success_at": "2026-12-05T12:38:43+08:00",
+    "last_success_at": "2026-12-06T12:11:10+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
-        "discovered": 275,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "discovered": 276,
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
         "discovered": 223,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 100,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 54,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
         "discovered": 321,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 63,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-05T12:38:43+08:00",
+        "last_success_at": "2026-12-06T12:11:10+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 52,
-      "ready": 52,
+      "total": 50,
+      "ready": 50,
       "pending": 0,
       "failed": 0,
       "ratio": 1.0

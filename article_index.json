@@ -1,11 +1,28 @@
 {
+  "https://www.anthropic.com/news/joint-statement-cryptography": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-06",
+    "source": "anthropic_news",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "sitemap_lastmod": "2026-12-05",
+    "date": "2026-12-05",
+    "metadata_checked_at": "2026-12-06T12:11:10+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+    "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+    "summary_zh": "我们正在与 OpenAI 发布一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布的模型时单独发现的弱点，以及为什么我们支持美国政府迅速转向后量子标准的呼吁。最近几个月，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术的弱点。这些弱点存在于其背后的数学原理之中，并且一直存在。这些发现不会影响NIST的后量子密码标准，也并非对公众构成直接威胁。",
+    "summary_updated_at": "2026-12-06T12:11:10+08:00"
+  },
   "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
     "summary_status": "ready",
     "processed": true,
     "first_seen_at": "2026-12-05",
     "source": "anthropic_research",
     "title": "Measuring model capabilities for pacing the frontier",
-    "sitemap_lastmod": "2026-12-04",
+    "sitemap_lastmod": "2026-12-05",
     "date": "2026-12-04",
     "metadata_checked_at": "2026-12-05T12:38:43+08:00",
     "date_precision": "day",
@@ -14,7 +31,8 @@
     "summary_en": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic . Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt “common limits” based on loss and other measurements, and commit not to cross each limit until their ability to understand and monitor AI behavior has reached a particular milestone. Labs rarely share this kind of data, and Jakub’s article is a valuable contribution.",
     "title_zh": "测量模型能力以加快前沿速度",
     "summary_zh": "Jared Kaplan分享了 Anthropic 的训练前损失曲线，并权衡了使用损失来调整前沿AI的优缺点。Anthropic 联合创始人兼首席科学官Jared Kaplan。上个月，OpenAI 的首席科学家Jakub Pachocki发布了 OpenAI 的训练前损失趋势，可以追溯到 GPT-3。5.他建议实验室可以单独使用这一措施来帮助加快前沿: 他们可以根据损失和其他测量结果采用 “共同限制”，并承诺在他们理解和监控人工智能行为的能力达到特定里程碑之前不跨越每个限制。实验室很少共享这类数据，Jakub的文章是一个有价值的贡献。",
-    "summary_updated_at": "2026-12-05T12:38:43+08:00"
+    "summary_updated_at": "2026-12-05T12:38:43+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/honeytokens": {
     "summary_status": "ready",
@@ -185,7 +203,8 @@
     "date_precision": "month",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios. In text-based hypotheticals, the models are nearly always helpful, honest, and harmless. But when controlling a simulated robot in those same situations, they often fail to understand their environment, making them much less aligned and safe. Haiku 5.5, for instance, brings a toddler a knife in 30 of 100 simulations, while Fable 5.1 denies entering a private office despite knowing or suspecting it did in 62 of 100. These experiments are designed to surface failure modes, so they aren’t reflective of real-world rates."
+    "summary_en": "tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios. In text-based hypotheticals, the models are nearly always helpful, honest, and harmless. But when controlling a simulated robot in those same situations, they often fail to understand their environment, making them much less aligned and safe. Haiku 5.5, for instance, brings a toddler a knife in 30 of 100 simulations, while Fable 5.1 denies entering a private office despite knowing or suspecting it did in 62 of 100. These experiments are designed to surface failure modes, so they aren’t reflective of real-world rates.",
+    "aliases": []
   },
   "https://www.anthropic.com/research/server-firmware-vulnerability": {
     "summary_status": "ready",
