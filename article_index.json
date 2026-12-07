@@ -14,7 +14,8 @@
     "summary_en": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
     "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
     "summary_zh": "我们正在与 OpenAI 发布一份关于密码学最新进展的联合声明，包括我们的研究人员在测试未发布的模型时单独发现的弱点，以及为什么我们支持美国政府迅速转向后量子标准的呼吁。最近几个月，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的加密技术的弱点。这些弱点存在于其背后的数学原理之中，并且一直存在。这些发现不会影响NIST的后量子密码标准，也并非对公众构成直接威胁。",
-    "summary_updated_at": "2026-12-06T12:11:10+08:00"
+    "summary_updated_at": "2026-12-06T12:11:10+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
     "summary_status": "ready",
@@ -402,7 +403,7 @@
     "first_seen_at": "2026-11-21",
     "source": "anthropic_news",
     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-    "sitemap_lastmod": "2026-11-20",
+    "sitemap_lastmod": "2026-12-06",
     "date": "2026-11-20",
     "metadata_checked_at": "2026-11-21T12:11:29+08:00",
     "date_precision": "day",
