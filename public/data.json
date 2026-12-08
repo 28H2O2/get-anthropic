@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-07",
-  "generated_at_iso": "2026-12-07T12:27:05+08:00",
+  "generated_at": "2026-12-08",
+  "generated_at_iso": "2026-12-08T16:29:04+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-07",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "title_en": "Can coding agents accelerate social science?",
+          "title_zh": "编码代理可以加速社会科学吗？",
+          "summary_zh": "我们随机给了400社会科学家使用 Claude 代码的权限。六个月后，他们比对照组开始了14% 更多的实证项目，但没有提交或发表更多的论文。在过去的一年中，研究人员迅速采用了编码剂。2026 3月，我们启动了一项随机对照试验，研究这些编码剂如何影响社会科学研究人员的生产力。我们招募了尚未采用编码代理的研究人员，并随机让他们中的400人访问 Claude 代码。然后，我们在接下来的六个月中对他们和对照组进行了调查。我们还跟踪了大约250名已经采用编码剂的研究人员。雄心勃勃的人工智能效益承诺往往取决于人工智能能否加速科学发现。",
+          "summary_en": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers. Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents. Ambitious promises of AI benefits often hinge on whether AI can accelerate scientific discovery.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-07",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "title_en": "How Anthropic's engineers turn ideas into AI agents",
+          "title_zh": "Anthropic 的工程师如何将创意转化为AI代理",
+          "summary_zh": "我们的前向部署工程师用于通过用例引入，设计，evals和sign-off获得代理并进入大型企业生产的过程。",
+          "summary_en": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-07",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "articles": [
@@ -2683,6 +2712,13 @@
     ],
     "anthropic_research": [
       {
+        "url": "https://www.anthropic.com/research/social-science-rct",
+        "title": "Can coding agents accelerate social science?",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-07",
+        "date_precision": "day"
+      },
+      {
         "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
         "title": "Measuring model capabilities for pacing the frontier",
         "desc": "Anthropic 研究论文与技术博客",
@@ -5343,6 +5379,13 @@
       }
     ],
     "claude_blog": [
+      {
+        "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+        "title": "How Anthropic's engineers turn ideas into AI agents",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-07",
+        "date_precision": "day"
+      },
       {
         "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
         "title": "Understanding the business value of Claude Code",
@@ -9555,60 +9598,60 @@
   ],
   "health": {
     "status": "ok",
-    "last_success_at": "2026-12-07T12:26:47+08:00",
+    "last_success_at": "2026-12-08T16:28:40+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
         "discovered": 276,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
-        "discovered": 223,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "discovered": 224,
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 100,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 54,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 321,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "discovered": 322,
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 63,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-07T12:26:47+08:00",
+        "last_success_at": "2026-12-08T16:28:40+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 47,
-      "ready": 47,
+      "total": 49,
+      "ready": 49,
       "pending": 0,
       "failed": 0,
       "ratio": 1.0

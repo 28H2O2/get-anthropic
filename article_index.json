@@ -1,4 +1,37 @@
 {
+  "https://www.anthropic.com/research/social-science-rct": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-08",
+    "source": "anthropic_research",
+    "title": "Can coding agents accelerate social science?",
+    "sitemap_lastmod": "2026-12-07",
+    "date": "2026-12-07",
+    "metadata_checked_at": "2026-12-08T16:28:40+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers. Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents. Ambitious promises of AI benefits often hinge on whether AI can accelerate scientific discovery.",
+    "title_zh": "编码代理可以加速社会科学吗？",
+    "summary_zh": "我们随机给了400社会科学家使用 Claude 代码的权限。六个月后，他们比对照组开始了14% 更多的实证项目，但没有提交或发表更多的论文。在过去的一年中，研究人员迅速采用了编码剂。2026 3月，我们启动了一项随机对照试验，研究这些编码剂如何影响社会科学研究人员的生产力。我们招募了尚未采用编码代理的研究人员，并随机让他们中的400人访问 Claude 代码。然后，我们在接下来的六个月中对他们和对照组进行了调查。我们还跟踪了大约250名已经采用编码剂的研究人员。雄心勃勃的人工智能效益承诺往往取决于人工智能能否加速科学发现。",
+    "summary_updated_at": "2026-12-08T16:28:40+08:00"
+  },
+  "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-08",
+    "source": "claude_blog",
+    "title": "How Anthropic's engineers turn ideas into AI agents",
+    "date": "2026-12-07",
+    "metadata_checked_at": "2026-12-08T16:28:40+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+    "title_zh": "Anthropic 的工程师如何将创意转化为AI代理",
+    "summary_zh": "我们的前向部署工程师用于通过用例引入，设计，evals和sign-off获得代理并进入大型企业生产的过程。",
+    "summary_updated_at": "2026-12-08T16:28:40+08:00"
+  },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
     "summary_status": "ready",
     "processed": true,
