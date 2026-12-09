@@ -1,4 +1,69 @@
 {
+  "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-09",
+    "source": "anthropic_research",
+    "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+    "sitemap_lastmod": "2026-12-08",
+    "date": "2026-12-08",
+    "metadata_checked_at": "2026-12-09T15:50:07+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel. Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare. In the 19th century, finding a new planet was the highest achievement in astronomy.",
+    "title_zh": "使用 Claude 在公共望远镜数据中找到新的矮行星候选者",
+    "summary_zh": "Claude 搜索了公共望远镜档案，发现了海王星以外的一个明亮的新矮行星候选者，与麻省理工学院的一个团队同时发现的物体相同。在过去的三十年中，天文学家已经确认发现了6,000多颗行星，但它们都是系外行星，围绕着其他恒星运行。虽然有数十亿颗恒星需要搜索，但我们只有一个太阳系，这个太阳系已经被研究了几个世纪。因此，找到一个绕太阳运行的相当大的新物体是很罕见的。在19世纪，发现一颗新行星是天文学的最高成就。",
+    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+  },
+  "https://claude.com/resources/articles/workload-authorization-grant": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-09",
+    "source": "claude_blog",
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "date": "2026-12-08",
+    "metadata_checked_at": "2026-12-09T15:50:07+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems. Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely. WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta. Authorization today often assumes a person is behind every request.",
+    "title_zh": "工作负载授权授予: 安全代理访问的开放标准",
+    "summary_zh": "WAG是一个基于OAuth的开放标准，为每个代理提供了自己的可追踪身份和对工具和系统的范围访问。今天，我们推出了对工作负载授权授予（WAG）的支持。WAG是一项基于OAuth的开放标准，它使代理能够以可追溯的身份并按限定范围访问工具和系统。这使企业能够更好地管控和掌握其代理的运行状况，从而更轻松地实现安全扩展。WAG由 Anthropic 共同创作，在 Claude Tag和 Claude 托管代理 (beta) 中受支持。今天的授权通常假设一个人是每个请求的幕后黑手。",
+    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+  },
+  "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-09",
+    "source": "claude_blog",
+    "title": "Bringing QuickBooks Financial Platform into Claude",
+    "date": "2026-12-08",
+    "metadata_checked_at": "2026-12-09T15:50:07+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects. Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+    "title_zh": "将QuickBooks财务平台引入 Claude",
+    "summary_zh": "认识你的AI思维伙伴。解决复杂问题，分析数据，编写代码，并在具有挑战性的项目上进行协作。Intuit的QuickBooks和Accountant Suite插件可让企业和会计师在 Claude 中管理他们的账簿，并在保存之前查看更改。",
+    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+  },
+  "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-09",
+    "source": "claude_blog",
+    "title": "Claude Tag is now generally available in Slack",
+    "date": "2026-12-08",
+    "metadata_checked_at": "2026-12-09T15:50:07+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend. Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+    "title_zh": "Claude 标签现已在Slack中普遍可用",
+    "summary_zh": "Claude 标记现在在Slack中普遍可用，因此团队可以在线程中进行 Claude 工作，而管理员可以控制访问、监督和支出。在Slack中标记 @Claude，就像队友一样，或者让它监视一个通道，以便与您的团队一起进行分诊、调查和完成工作。",
+    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+  },
   "https://www.anthropic.com/research/social-science-rct": {
     "summary_status": "ready",
     "processed": true,
@@ -14,7 +79,8 @@
     "summary_en": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers. Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents. Ambitious promises of AI benefits often hinge on whether AI can accelerate scientific discovery.",
     "title_zh": "编码代理可以加速社会科学吗？",
     "summary_zh": "我们随机给了400社会科学家使用 Claude 代码的权限。六个月后，他们比对照组开始了14% 更多的实证项目，但没有提交或发表更多的论文。在过去的一年中，研究人员迅速采用了编码剂。2026 3月，我们启动了一项随机对照试验，研究这些编码剂如何影响社会科学研究人员的生产力。我们招募了尚未采用编码代理的研究人员，并随机让他们中的400人访问 Claude 代码。然后，我们在接下来的六个月中对他们和对照组进行了调查。我们还跟踪了大约250名已经采用编码剂的研究人员。雄心勃勃的人工智能效益承诺往往取决于人工智能能否加速科学发现。",
-    "summary_updated_at": "2026-12-08T16:28:40+08:00"
+    "summary_updated_at": "2026-12-08T16:28:40+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
     "summary_status": "ready",
@@ -30,7 +96,8 @@
     "summary_en": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
     "title_zh": "Anthropic 的工程师如何将创意转化为AI代理",
     "summary_zh": "我们的前向部署工程师用于通过用例引入，设计，evals和sign-off获得代理并进入大型企业生产的过程。",
-    "summary_updated_at": "2026-12-08T16:28:40+08:00"
+    "summary_updated_at": "2026-12-08T16:28:40+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
     "summary_status": "ready",

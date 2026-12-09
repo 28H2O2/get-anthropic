@@ -1,8 +1,61 @@
 {
-  "generated_at": "2026-12-08",
-  "generated_at_iso": "2026-12-08T16:29:04+08:00",
+  "generated_at": "2026-12-09",
+  "generated_at_iso": "2026-12-09T15:50:34+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-08",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "title_en": "Using Claude to find a new dwarf planet candidate in public telescope data",
+          "title_zh": "使用 Claude 在公共望远镜数据中找到新的矮行星候选者",
+          "summary_zh": "Claude 搜索了公共望远镜档案，发现了海王星以外的一个明亮的新矮行星候选者，与麻省理工学院的一个团队同时发现的物体相同。在过去的三十年中，天文学家已经确认发现了6,000多颗行星，但它们都是系外行星，围绕着其他恒星运行。虽然有数十亿颗恒星需要搜索，但我们只有一个太阳系，这个太阳系已经被研究了几个世纪。因此，找到一个绕太阳运行的相当大的新物体是很罕见的。在19世纪，发现一颗新行星是天文学的最高成就。",
+          "summary_en": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel. Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare. In the 19th century, finding a new planet was the highest achievement in astronomy.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-08",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "title_en": "Claude Tag is now generally available in Slack",
+          "title_zh": "Claude 标签现已在Slack中普遍可用",
+          "summary_zh": "Claude 标记现在在Slack中普遍可用，因此团队可以在线程中进行 Claude 工作，而管理员可以控制访问、监督和支出。在Slack中标记 @Claude，就像队友一样，或者让它监视一个通道，以便与您的团队一起进行分诊、调查和完成工作。",
+          "summary_en": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend. Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-08",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "title_en": "Bringing QuickBooks Financial Platform into Claude",
+          "title_zh": "将QuickBooks财务平台引入 Claude",
+          "summary_zh": "认识你的AI思维伙伴。解决复杂问题，分析数据，编写代码，并在具有挑战性的项目上进行协作。Intuit的QuickBooks和Accountant Suite插件可让企业和会计师在 Claude 中管理他们的账簿，并在保存之前查看更改。",
+          "summary_en": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects. Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-08",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/workload-authorization-grant",
+          "title_en": "Workload Authorization Grant: an open standard for secure agent access",
+          "title_zh": "工作负载授权授予: 安全代理访问的开放标准",
+          "summary_zh": "WAG是一个基于OAuth的开放标准，为每个代理提供了自己的可追踪身份和对工具和系统的范围访问。今天，我们推出了对工作负载授权授予（WAG）的支持。WAG是一项基于OAuth的开放标准，它使代理能够以可追溯的身份并按限定范围访问工具和系统。这使企业能够更好地管控和掌握其代理的运行状况，从而更轻松地实现安全扩展。WAG由 Anthropic 共同创作，在 Claude Tag和 Claude 托管代理 (beta) 中受支持。今天的授权通常假设一个人是每个请求的幕后黑手。",
+          "summary_en": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems. Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely. WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta. Authorization today often assumes a person is behind every request.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-08",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "articles": [
@@ -2712,6 +2765,13 @@
     ],
     "anthropic_research": [
       {
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-08",
+        "date_precision": "day"
+      },
+      {
         "url": "https://www.anthropic.com/research/social-science-rct",
         "title": "Can coding agents accelerate social science?",
         "desc": "Anthropic 研究论文与技术博客",
@@ -5379,6 +5439,27 @@
       }
     ],
     "claude_blog": [
+      {
+        "url": "https://claude.com/resources/articles/workload-authorization-grant",
+        "title": "Workload Authorization Grant: an open standard for secure agent access",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-08",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+        "title": "Bringing QuickBooks Financial Platform into Claude",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-08",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "title": "Claude Tag is now generally available in Slack",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-08",
+        "date_precision": "day"
+      },
       {
         "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
         "title": "How Anthropic's engineers turn ideas into AI agents",
@@ -9598,60 +9679,60 @@
   ],
   "health": {
     "status": "ok",
-    "last_success_at": "2026-12-08T16:28:40+08:00",
+    "last_success_at": "2026-12-09T15:50:07+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
         "discovered": 276,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
-        "discovered": 224,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "discovered": 225,
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 100,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 54,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 322,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "discovered": 325,
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 63,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-08T16:28:40+08:00",
+        "last_success_at": "2026-12-09T15:50:07+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 49,
-      "ready": 49,
+      "total": 53,
+      "ready": 53,
       "pending": 0,
       "failed": 0,
       "ratio": 1.0
