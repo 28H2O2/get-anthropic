@@ -1,11 +1,76 @@
 {
+  "https://www.anthropic.com/research/multi-agent-governance": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-10",
+    "source": "anthropic_research",
+    "title": "The political economy of multi-agent governance",
+    "sitemap_lastmod": "2026-12-09",
+    "date": "2026-12-09",
+    "metadata_checked_at": "2026-12-10T19:28:05+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.” Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli Political economy is the study of how human societies make collective decisions and govern themselves. A foundational idea in the field is that people with a shared goal can produce bad results for the group even when they each act sensibly. At Anthropic, we’ve seen similar collective failures emerge in our internal multi-agent systems—where groups of AI agents work together in teams ranging from a few to thousands.",
+    "title_zh": "多主体治理的政治经济学",
+    "summary_zh": "即使每个人的行为都很明智，AI代理组也可能一起失败。我们研究了集体行动的五个典型失败，其中四个在我们自己的系统中观察到，并测试了从 “多人系统” 的历史中得出的潜在缓解措施。安德鲁·霍尔，海伦·王，卡罗琳·邹，迈尔斯·麦凯恩，而深层的甘古里政治经济学是研究人类社会如何做出集体决策和自我管理的。该领域的一个基本观点是，有共同目标的人即使每个人都明智地行动，也会给团队带来不好的结果。在 Anthropic, 我们已经看到类似的集体失败出现在我们的内部多智能体系统中-其中AI智能体组在团队中合作，从几个到数千个。",
+    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+  },
+  "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-10",
+    "source": "claude_blog",
+    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+    "date": "2026-12-09",
+    "metadata_checked_at": "2026-12-10T19:28:05+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Apply the classification your company uses for files and email to how your employees use Claude. Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API. The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta. Owners can now choose which Microsoft Purview sensitivity labels to block.",
+    "title_zh": "Claude 企业版支持Microsoft权限范围敏感度标签 (MIP)",
+    "summary_zh": "将公司用于文件和电子邮件的分类应用于员工使用 Claude 的方式。Claude Enterprise现在支持Microsoft Purview sensitivity labels (MIP)，因此您可以将公司已用于文件和电子邮件的分类应用于员工使用 Claude 的方式。您可以在Microsoft 365连接器和 Claude for Microsoft 365中阻止带标签的内容，使用推理挂钩实时检查上载到聊天和项目的文件，并在合规性 API 中追溯查看已上载文件的标签。安全中心现在也可用于 Claude Enterprise，管理员可以通过测试版中的管理员 API 和合规性 API 查看其组织的连接器。所有者现在可以选择要阻止的Microsoft权限敏感度标签。",
+    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+  },
+  "https://claude.com/resources/articles/explore-artifacts": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-10",
+    "source": "claude_blog",
+    "title": "Find and build on artifacts your coworkers share",
+    "date": "2026-12-09",
+    "metadata_checked_at": "2026-12-10T19:28:05+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas. Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab) , you can use it or make your own version instead of starting from scratch. Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one. Explore is in beta on web and desktop. It’s off by default on Enterprise, and the public page isn’t available in the EU or UK. An artifact is something you make by describing it to Claude, like a dashboard or a pricing calculator.",
+    "title_zh": "查找并构建您的同事共享的工件",
+    "summary_zh": "探索可帮助您的团队找到工件同事共享并制作自己的版本。它在web和桌面测试中，有一个新想法的公共页面。从今天开始，当同事使用 Claude 制作一些有用的东西并将其分享到浏览页面 (在新选项卡中打开) 时，您可以使用它或制作自己的版本，而不是从头开始。Team和Enterprise上的公司拥有自己的 “探索” 页面，任何人都可以浏览公共页面。Explore在web和桌面上处于beta阶段。默认情况下，它在Enterprise上处于关闭状态，并且公共页面在欧盟或英国不可用。神器是你通过向 Claude 描述它来制作的东西，比如仪表板或定价计算器。",
+    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+  },
+  "https://claude.com/resources/articles/async-tools": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-10",
+    "source": "claude_blog",
+    "title": "Keep agents working while they wait for tools",
+    "date": "2026-12-09",
+    "metadata_checked_at": "2026-12-10T19:28:05+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents. Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes. Without async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes.",
+    "title_zh": "让客服人员在等待工具时也能继续工作",
+    "summary_zh": "异步工具让 Claude 在工具运行时继续工作。通常在消息 API, 也可在 Claude 托管代理中使用。今天，我们推出了异步工具，通常在消息 API 中提供。异步工具也可以在 Claude 托管代理中使用，这是公共beta版。使用异步工具，等待一个工具不再占用任务的其余部分，因此 Claude 可以在构建或测试运行完成时继续工作。如果没有异步工具，Claude 将等待每个工具调用的结果，然后再继续。使用异步工具，您的应用程序可以告诉 Claude 结果稍后，因此 Claude 可以继续进行其他工作。例如，假设您要求 Claude 运行一个20分钟的测试套件，并编写不相关的发行说明。",
+    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+  },
   "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
     "summary_status": "ready",
     "processed": true,
     "first_seen_at": "2026-12-09",
     "source": "anthropic_research",
     "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
-    "sitemap_lastmod": "2026-12-08",
+    "sitemap_lastmod": "2026-12-09",
     "date": "2026-12-08",
     "metadata_checked_at": "2026-12-09T15:50:07+08:00",
     "date_precision": "day",
@@ -14,7 +79,40 @@
     "summary_en": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel. Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare. In the 19th century, finding a new planet was the highest achievement in astronomy.",
     "title_zh": "使用 Claude 在公共望远镜数据中找到新的矮行星候选者",
     "summary_zh": "Claude 搜索了公共望远镜档案，发现了海王星以外的一个明亮的新矮行星候选者，与麻省理工学院的一个团队同时发现的物体相同。在过去的三十年中，天文学家已经确认发现了6,000多颗行星，但它们都是系外行星，围绕着其他恒星运行。虽然有数十亿颗恒星需要搜索，但我们只有一个太阳系，这个太阳系已经被研究了几个世纪。因此，找到一个绕太阳运行的相当大的新物体是很罕见的。在19世纪，发现一颗新行星是天文学的最高成就。",
-    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+    "summary_updated_at": "2026-12-09T15:50:07+08:00",
+    "aliases": []
+  },
+  "https://claude.dev/blog/unhobbling-agent-harnesses": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-10",
+    "source": "claude_blog",
+    "title": "Unhobbling agent harnesses / claude.dev Blog",
+    "date": "2026-12-08",
+    "metadata_checked_at": "2026-12-10T19:28:05+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Agent harnesses need to balance adding structure with getting out of Claudeâs way . Harness engineering often involves adding structure , such as prescriptive instructions, to patch model limitations or fix observed agent failures. But, as Claude gets more capable, itâs important to get out of Claudeâs way by removing structure that is no longer helpful (Figure 1). This article identifies several harness anti-patterns that hobble frontier models. We also share two commands, harness-audit and prompt-audit , in the claude-api skill to help you find and fix them. Claude has gotten better at checking its work and longer-horizon tasks, which has turned yesterdayâs best practices into todayâs anti-patterns. The patches below now often add cost without adding any performance gains.",
+    "title_zh": "Unhbling代理线束/claude.Dev博客",
+    "summary_zh": "代理线束需要平衡增加结构和摆脱 Claude 的方式。线束工程通常涉及添加结构，例如说明性指令，以修补模型限制或修复观察到的代理故障。但是，随着 Claude 变得更有能力，通过移除不再有用的结构来摆脱 Claude 的方式变得很重要 (图1)。本文指出了若干会制约前沿模型发展的线束反模式。我们还在claude-api技能中分享了两个命令，即harness-audit和prompt-audit，以帮助您找到并修复它们。Claude 在检查其工作和长期任务方面做得更好，这使昨天的最佳实践变成了今天的反模式。下面的补丁如今往往只增加了成本，却并未带来任何性能提升。",
+    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+  },
+  "https://claude.dev/blog/our-prs-doubled-every-45-days": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-10",
+    "source": "claude_blog",
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog",
+    "date": "2026-12-08",
+    "metadata_checked_at": "2026-12-10T19:28:05+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes. We were opening PRs faster than we could clear them. Changes were piling up. We saw people develop one of two patterns to address this challenge: This is not a problem unique to Anthropic. Our customers have been running into it, even with AI code review in place. A Harvard study of 655 firms found that coding agents raised the number of pull requests while the time from submission to approval went up. And 79% of those firms had already adopted AI code review tools. In my experience, adding an AI reviewer alone is not enough. If a person still has to approve every change, people are still the limit.",
+    "title_zh": "我们的PR每45天翻一番。以下是代码审查保持的方式。/claude.Dev博客",
+    "summary_zh": "我们如何决定哪些更改需要人工审查员: 在 Claude 代码CLI和 Claude 应用程序中，回复下降了约3分之2%，而我们获得的更改数量是其他更改的七倍以上。我们打开PRs的速度比我们清除它们的速度快。变化正在堆积。我们看到人们开发了两种模式来应对这一挑战: 这不是 Anthropic 独有的问题。我们的客户一直在使用它，即使有人工智能代码审查。哈佛大学对655公司的一项研究发现，编码代理提高了拉取请求的数量，而从提交到批准的时间却增加了。而且，这些企业中有79%已经采用了人工智能代码审查工具。根据我的经验，仅添加AI reviewer是不够的。如果一个人仍然必须批准每个更改，那么人仍然是极限。",
+    "summary_updated_at": "2026-12-10T19:28:05+08:00"
   },
   "https://claude.com/resources/articles/workload-authorization-grant": {
     "summary_status": "ready",
@@ -30,7 +128,8 @@
     "summary_en": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems. Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely. WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta. Authorization today often assumes a person is behind every request.",
     "title_zh": "工作负载授权授予: 安全代理访问的开放标准",
     "summary_zh": "WAG是一个基于OAuth的开放标准，为每个代理提供了自己的可追踪身份和对工具和系统的范围访问。今天，我们推出了对工作负载授权授予（WAG）的支持。WAG是一项基于OAuth的开放标准，它使代理能够以可追溯的身份并按限定范围访问工具和系统。这使企业能够更好地管控和掌握其代理的运行状况，从而更轻松地实现安全扩展。WAG由 Anthropic 共同创作，在 Claude Tag和 Claude 托管代理 (beta) 中受支持。今天的授权通常假设一个人是每个请求的幕后黑手。",
-    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+    "summary_updated_at": "2026-12-09T15:50:07+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
     "summary_status": "ready",
@@ -46,7 +145,8 @@
     "summary_en": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects. Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
     "title_zh": "将QuickBooks财务平台引入 Claude",
     "summary_zh": "认识你的AI思维伙伴。解决复杂问题，分析数据，编写代码，并在具有挑战性的项目上进行协作。Intuit的QuickBooks和Accountant Suite插件可让企业和会计师在 Claude 中管理他们的账簿，并在保存之前查看更改。",
-    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+    "summary_updated_at": "2026-12-09T15:50:07+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
     "summary_status": "ready",
@@ -62,7 +162,8 @@
     "summary_en": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend. Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
     "title_zh": "Claude 标签现已在Slack中普遍可用",
     "summary_zh": "Claude 标记现在在Slack中普遍可用，因此团队可以在线程中进行 Claude 工作，而管理员可以控制访问、监督和支出。在Slack中标记 @Claude，就像队友一样，或者让它监视一个通道，以便与您的团队一起进行分诊、调查和完成工作。",
-    "summary_updated_at": "2026-12-09T15:50:07+08:00"
+    "summary_updated_at": "2026-12-09T15:50:07+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/social-science-rct": {
     "summary_status": "ready",
@@ -10052,6 +10153,19 @@
     "aliases": [],
     "metadata_checked_at": "2026-10-21T16:07:55+08:00",
     "fetch_status": "ok"
+  },
+  "https://alignment.anthropic.com/2026/pretraining-misalignment": {
+    "summary_status": "pending",
+    "processed": false,
+    "first_seen_at": "2026-12-10",
+    "source": "alignment",
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "date": "2026",
+    "metadata_checked_at": "2026-12-10T19:28:05+08:00",
+    "date_precision": "year",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Matthew Jagielski* , Yijin Hua* , Jonathan Hayase* , Aditya Singh* Monty Evans , Wes Gurnee , Harish Kamath , Daryl S , Thomas Steinke , Adam Jermyn , Zihan Wang We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this. In this post we show that models can learn some misaligned behaviors from their pretraining data, and that standard post-training doesn't reliably remove them. We find evidence that pretraining data contributes to three kinds of concerning behavior in Claude models: i) unprompted harmful outputs, ii) backdoors and false beliefs, and iii) strategic reasoning about their own training."
   },
   "https://alignment.anthropic.com/2026/neuron-basis-theory": {
     "summary_status": "pending",
