@@ -1,4 +1,54 @@
 {
+  "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-11",
+    "source": "anthropic_research",
+    "title": "Understanding the acceleration in AI capabilities",
+    "sitemap_lastmod": "2026-12-10",
+    "date": "2026-12-10",
+    "metadata_checked_at": "2026-12-11T20:12:59+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute. Demis Hassabis has argued recently that humanity is in the “ foothills of the singularity ”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities.",
+    "title_zh": "了解AI功能的加速",
+    "summary_zh": "在什么情况下，我们应该期待人工智能的加速发展会继续下去，如果这样做的话，世界会走向何方？Charles I. Jones，Johannes Hermle，Benjamin F. Jones，Anton Korinek，Christopher Tonetti，Peter McCrory此处表达的观点仅代表作者的观点，不一定代表 Anthropic 或 Anthropic 研究所的观点。Demis Hassabis最近认为，人类正处于 “奇点的山脚下” -- 我们可能距离与人类认知能力相匹配的人工智能系统只有几年的时间。",
+    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+  },
+  "https://www.anthropic.com/news/risk-report-updates": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-11",
+    "source": "anthropic_news",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "sitemap_lastmod": "2026-12-11",
+    "date": "2026-12-10",
+    "metadata_checked_at": "2026-12-11T20:12:59+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August.",
+    "title_zh": "更新我们8月风险报告中的对齐问题与人工智能研发风险评估",
+    "summary_zh": "我们正在发布我们的2026年8月风险报告的两个更新，关于错位和自动化人工智能研发的灾难性风险。2026年8月，我们发布了最新的风险报告，定期评估我们的人工智能系统构成的灾难性风险水平，以及我们正在采取的措施。今天，我们发布了该报告的两个更新，以反映我们最新的内部模型如何改变了我们对错位和自动人工智能研发 (AI R & D) 造成的灾难性风险的评估。1对齐。我们最新的评估是，错位造成的灾难性风险 “低”，但自8月以来有所增加。",
+    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+  },
+  "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-11",
+    "source": "claude_blog",
+    "title": "Work has a new rhythm with Claude Duet",
+    "date": "2026-12-10",
+    "metadata_checked_at": "2026-12-11T20:12:59+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans. Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+    "title_zh": "Claude 二重唱新节奏",
+    "summary_zh": "Claude Duet是一个积极主动的工作代理人，没有等待名单就退出了研究预览。它在150国家/地区的Pro，Max，Ultra和Team计划中可用。Claude Duet现已退出研究预览，在150多个国家/地区可用于Pro、Max、Ultra和Team计划，没有等待名单。我们正在努力将其带到欧洲经济区，英国和瑞士。",
+    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+  },
   "https://www.anthropic.com/research/multi-agent-governance": {
     "summary_status": "ready",
     "processed": true,
@@ -14,7 +64,8 @@
     "summary_en": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.” Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli Political economy is the study of how human societies make collective decisions and govern themselves. A foundational idea in the field is that people with a shared goal can produce bad results for the group even when they each act sensibly. At Anthropic, we’ve seen similar collective failures emerge in our internal multi-agent systems—where groups of AI agents work together in teams ranging from a few to thousands.",
     "title_zh": "多主体治理的政治经济学",
     "summary_zh": "即使每个人的行为都很明智，AI代理组也可能一起失败。我们研究了集体行动的五个典型失败，其中四个在我们自己的系统中观察到，并测试了从 “多人系统” 的历史中得出的潜在缓解措施。安德鲁·霍尔，海伦·王，卡罗琳·邹，迈尔斯·麦凯恩，而深层的甘古里政治经济学是研究人类社会如何做出集体决策和自我管理的。该领域的一个基本观点是，有共同目标的人即使每个人都明智地行动，也会给团队带来不好的结果。在 Anthropic, 我们已经看到类似的集体失败出现在我们的内部多智能体系统中-其中AI智能体组在团队中合作，从几个到数千个。",
-    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+    "summary_updated_at": "2026-12-10T19:28:05+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
     "summary_status": "ready",
@@ -30,7 +81,8 @@
     "summary_en": "Apply the classification your company uses for files and email to how your employees use Claude. Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API. The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta. Owners can now choose which Microsoft Purview sensitivity labels to block.",
     "title_zh": "Claude 企业版支持Microsoft权限范围敏感度标签 (MIP)",
     "summary_zh": "将公司用于文件和电子邮件的分类应用于员工使用 Claude 的方式。Claude Enterprise现在支持Microsoft Purview sensitivity labels (MIP)，因此您可以将公司已用于文件和电子邮件的分类应用于员工使用 Claude 的方式。您可以在Microsoft 365连接器和 Claude for Microsoft 365中阻止带标签的内容，使用推理挂钩实时检查上载到聊天和项目的文件，并在合规性 API 中追溯查看已上载文件的标签。安全中心现在也可用于 Claude Enterprise，管理员可以通过测试版中的管理员 API 和合规性 API 查看其组织的连接器。所有者现在可以选择要阻止的Microsoft权限敏感度标签。",
-    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+    "summary_updated_at": "2026-12-10T19:28:05+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/explore-artifacts": {
     "summary_status": "ready",
@@ -46,7 +98,8 @@
     "summary_en": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas. Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab) , you can use it or make your own version instead of starting from scratch. Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one. Explore is in beta on web and desktop. It’s off by default on Enterprise, and the public page isn’t available in the EU or UK. An artifact is something you make by describing it to Claude, like a dashboard or a pricing calculator.",
     "title_zh": "查找并构建您的同事共享的工件",
     "summary_zh": "探索可帮助您的团队找到工件同事共享并制作自己的版本。它在web和桌面测试中，有一个新想法的公共页面。从今天开始，当同事使用 Claude 制作一些有用的东西并将其分享到浏览页面 (在新选项卡中打开) 时，您可以使用它或制作自己的版本，而不是从头开始。Team和Enterprise上的公司拥有自己的 “探索” 页面，任何人都可以浏览公共页面。Explore在web和桌面上处于beta阶段。默认情况下，它在Enterprise上处于关闭状态，并且公共页面在欧盟或英国不可用。神器是你通过向 Claude 描述它来制作的东西，比如仪表板或定价计算器。",
-    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+    "summary_updated_at": "2026-12-10T19:28:05+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/async-tools": {
     "summary_status": "ready",
@@ -62,7 +115,8 @@
     "summary_en": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents. Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes. Without async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes.",
     "title_zh": "让客服人员在等待工具时也能继续工作",
     "summary_zh": "异步工具让 Claude 在工具运行时继续工作。通常在消息 API, 也可在 Claude 托管代理中使用。今天，我们推出了异步工具，通常在消息 API 中提供。异步工具也可以在 Claude 托管代理中使用，这是公共beta版。使用异步工具，等待一个工具不再占用任务的其余部分，因此 Claude 可以在构建或测试运行完成时继续工作。如果没有异步工具，Claude 将等待每个工具调用的结果，然后再继续。使用异步工具，您的应用程序可以告诉 Claude 结果稍后，因此 Claude 可以继续进行其他工作。例如，假设您要求 Claude 运行一个20分钟的测试套件，并编写不相关的发行说明。",
-    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+    "summary_updated_at": "2026-12-10T19:28:05+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
     "summary_status": "ready",
@@ -96,7 +150,8 @@
     "summary_en": "Agent harnesses need to balance adding structure with getting out of Claudeâs way . Harness engineering often involves adding structure , such as prescriptive instructions, to patch model limitations or fix observed agent failures. But, as Claude gets more capable, itâs important to get out of Claudeâs way by removing structure that is no longer helpful (Figure 1). This article identifies several harness anti-patterns that hobble frontier models. We also share two commands, harness-audit and prompt-audit , in the claude-api skill to help you find and fix them. Claude has gotten better at checking its work and longer-horizon tasks, which has turned yesterdayâs best practices into todayâs anti-patterns. The patches below now often add cost without adding any performance gains.",
     "title_zh": "Unhbling代理线束/claude.Dev博客",
     "summary_zh": "代理线束需要平衡增加结构和摆脱 Claude 的方式。线束工程通常涉及添加结构，例如说明性指令，以修补模型限制或修复观察到的代理故障。但是，随着 Claude 变得更有能力，通过移除不再有用的结构来摆脱 Claude 的方式变得很重要 (图1)。本文指出了若干会制约前沿模型发展的线束反模式。我们还在claude-api技能中分享了两个命令，即harness-audit和prompt-audit，以帮助您找到并修复它们。Claude 在检查其工作和长期任务方面做得更好，这使昨天的最佳实践变成了今天的反模式。下面的补丁如今往往只增加了成本，却并未带来任何性能提升。",
-    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+    "summary_updated_at": "2026-12-10T19:28:05+08:00",
+    "aliases": []
   },
   "https://claude.dev/blog/our-prs-doubled-every-45-days": {
     "summary_status": "ready",
@@ -112,7 +167,8 @@
     "summary_en": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes. We were opening PRs faster than we could clear them. Changes were piling up. We saw people develop one of two patterns to address this challenge: This is not a problem unique to Anthropic. Our customers have been running into it, even with AI code review in place. A Harvard study of 655 firms found that coding agents raised the number of pull requests while the time from submission to approval went up. And 79% of those firms had already adopted AI code review tools. In my experience, adding an AI reviewer alone is not enough. If a person still has to approve every change, people are still the limit.",
     "title_zh": "我们的PR每45天翻一番。以下是代码审查保持的方式。/claude.Dev博客",
     "summary_zh": "我们如何决定哪些更改需要人工审查员: 在 Claude 代码CLI和 Claude 应用程序中，回复下降了约3分之2%，而我们获得的更改数量是其他更改的七倍以上。我们打开PRs的速度比我们清除它们的速度快。变化正在堆积。我们看到人们开发了两种模式来应对这一挑战: 这不是 Anthropic 独有的问题。我们的客户一直在使用它，即使有人工智能代码审查。哈佛大学对655公司的一项研究发现，编码代理提高了拉取请求的数量，而从提交到批准的时间却增加了。而且，这些企业中有79%已经采用了人工智能代码审查工具。根据我的经验，仅添加AI reviewer是不够的。如果一个人仍然必须批准每个更改，那么人仍然是极限。",
-    "summary_updated_at": "2026-12-10T19:28:05+08:00"
+    "summary_updated_at": "2026-12-10T19:28:05+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/workload-authorization-grant": {
     "summary_status": "ready",
@@ -182,6 +238,22 @@
     "summary_zh": "我们随机给了400社会科学家使用 Claude 代码的权限。六个月后，他们比对照组开始了14% 更多的实证项目，但没有提交或发表更多的论文。在过去的一年中，研究人员迅速采用了编码剂。2026 3月，我们启动了一项随机对照试验，研究这些编码剂如何影响社会科学研究人员的生产力。我们招募了尚未采用编码代理的研究人员，并随机让他们中的400人访问 Claude 代码。然后，我们在接下来的六个月中对他们和对照组进行了调查。我们还跟踪了大约250名已经采用编码剂的研究人员。雄心勃勃的人工智能效益承诺往往取决于人工智能能否加速科学发现。",
     "summary_updated_at": "2026-12-08T16:28:40+08:00",
     "aliases": []
+  },
+  "https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-11",
+    "source": "cookbook",
+    "title": "Unblocking Code Review with Claude Managed Agents | Claude Cookbook",
+    "date": "2026-12-07",
+    "metadata_checked_at": "2026-12-11T20:12:59+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Find, prove and fix a pull request's bugs on Claude Managed Agents, with a custom tool your code answers deciding each proof. Agents now write most of our code from start to finish, and that has moved the bottleneck to review. Many teams, including ours, now have more code to review than people to review it. Code is finally being produced both fast and at a high quality, but if review stays fully manual, we spend our scarcest resource, our attention, on the step where agents could help the most. Human attention was the bottleneck in coding all along, and we shouldn't rebuild it in review. This notebook builds that review on Claude Managed Agents. A bug hunting agent finds bugs in a pull request, a verifier proves each one with a test, and a patcher fixes it.",
+    "title_zh": "使用 Claude 个托管代理解锁代码审查 | Claude 说明书",
+    "summary_zh": "在 Claude 托管代理上查找、证明和修复拉取请求的错误，并使用自定义工具来确定每个证明。代理现在从头到尾编写我们的大部分代码，这已经将瓶颈转移到审查。许多团队，包括我们的团队，现在有更多的代码审查比人们审查它。代码最终被快速和高质量地生成，但是如果审查完全是手动的，我们会把我们最稀缺的资源，我们的注意力，花在代理可以提供最大帮助的步骤上。人类的注意力一直是编码的瓶颈，我们不应该在审查中重建它。此笔记本在 Claude 托管代理上构建该审阅。bug搜寻代理在拉取请求中发现bug，验证者通过测试证明每个bug，然后修补程序对其进行修复。",
+    "summary_updated_at": "2026-12-11T20:12:59+08:00"
   },
   "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
     "summary_status": "ready",
@@ -597,6 +669,22 @@
     "summary_zh": "安全和技术领导者如何确定和限制编码代理风险: 特定于AI的风险、 Claude 代码的分层防御和集中实施的策略。编码代理可能已经在您的组织中编写代码并打开拉取请求。对于许多龙头企业而言，它们也在对其进行评估、测试并加以整合。例如，在对整个工程组织的 Claude 代码进行标准化后，Salesforce ¹ 报告说: 随着代理商的工作越来越多，技术和安全领导者必须通过分层控制 (如检查权限和有界环境) 来降低即时注入和特权滥用等风险。前两章着重于界定风险范围。我们讨论了每个AI提供商应满足的要求以及要减轻的四个代理风险。",
     "summary_updated_at": "2026-11-24T15:01:36+08:00",
     "aliases": []
+  },
+  "https://platform.claude.com/cookbook/claude-agent-sdk-pr-review-crew-pr-review-crew": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-11",
+    "source": "cookbook",
+    "title": "Unblocking Code Review with the Claude Agent SDK | Claude Cookbook",
+    "date": "2026-11-21",
+    "metadata_checked_at": "2026-12-11T20:12:59+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Build a team of agents that reviews every pull request before it takes up your engineers' scarcest resource, their attention. Each bug must be proven before an agent writes a fix, so reviewers can focus on the problems that cost them the most time and cause the biggest headaches. This notebook builds the team on the Claude Agent SDK. Agents now write most of our code from start to finish, and that has moved the bottleneck to review. Many teams, including ours, now have more code to review than people to review it. Code is finally being produced both fast and at a high quality, but if review stays fully manual, we spend our scarcest resource, our attention, on the step where agents could help the most.",
+    "title_zh": "使用 Claude 代理SDK | Claude 说明书解锁代码审查",
+    "summary_zh": "建立一个代理团队，在每个拉取请求占用工程师最稀缺的资源 (他们的注意力) 之前对其进行审查。每个bug都必须在代理编写修复程序之前进行验证，以便审阅者可以专注于花费最多时间并引起最大麻烦的问题。此笔记本在 Claude 代理SDK上构建团队。如今，代理们负责从头到尾编写我们大部分的代码，这使得审查环节成为了新的瓶颈。包括我们在内的许多团队，如今待评审的代码量已经超过了负责评审的人力。代码的产出速度和质量终于都得到了提升，但如果代码审查仍完全依赖人工，我们就会把最稀缺的资源——注意力——耗费在那些自动化工具本可发挥最大作用的环节上。",
+    "summary_updated_at": "2026-12-11T20:12:59+08:00"
   },
   "https://www.anthropic.com/news/ipo-close": {
     "summary_status": "ready",
@@ -10165,7 +10253,8 @@
     "date_precision": "year",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Matthew Jagielski* , Yijin Hua* , Jonathan Hayase* , Aditya Singh* Monty Evans , Wes Gurnee , Harish Kamath , Daryl S , Thomas Steinke , Adam Jermyn , Zihan Wang We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this. In this post we show that models can learn some misaligned behaviors from their pretraining data, and that standard post-training doesn't reliably remove them. We find evidence that pretraining data contributes to three kinds of concerning behavior in Claude models: i) unprompted harmful outputs, ii) backdoors and false beliefs, and iii) strategic reasoning about their own training."
+    "summary_en": "Matthew Jagielski* , Yijin Hua* , Jonathan Hayase* , Aditya Singh* Monty Evans , Wes Gurnee , Harish Kamath , Daryl S , Thomas Steinke , Adam Jermyn , Zihan Wang We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this. In this post we show that models can learn some misaligned behaviors from their pretraining data, and that standard post-training doesn't reliably remove them. We find evidence that pretraining data contributes to three kinds of concerning behavior in Claude models: i) unprompted harmful outputs, ii) backdoors and false beliefs, and iii) strategic reasoning about their own training.",
+    "aliases": []
   },
   "https://alignment.anthropic.com/2026/neuron-basis-theory": {
     "summary_status": "pending",
