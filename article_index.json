@@ -1,4 +1,20 @@
 {
+  "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-12",
+    "source": "claude_blog",
+    "title": "Giving defenders the advantage in the AI transition",
+    "date": "2026-12-11",
+    "metadata_checked_at": "2026-12-12T20:25:06+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+    "title_zh": "让防御者在AI转型中获得优势",
+    "summary_zh": "Anthropic 网络安全负责人Michael Moore分享了安全团队现在可以采取的措施，以防御基于AI的攻击，以及为什么他认为AI从长远来看会有利于防御者。",
+    "summary_updated_at": "2026-12-12T20:25:06+08:00"
+  },
   "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
     "summary_status": "ready",
     "processed": true,
@@ -14,7 +30,8 @@
     "summary_en": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute. Demis Hassabis has argued recently that humanity is in the “ foothills of the singularity ”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities.",
     "title_zh": "了解AI功能的加速",
     "summary_zh": "在什么情况下，我们应该期待人工智能的加速发展会继续下去，如果这样做的话，世界会走向何方？Charles I. Jones，Johannes Hermle，Benjamin F. Jones，Anton Korinek，Christopher Tonetti，Peter McCrory此处表达的观点仅代表作者的观点，不一定代表 Anthropic 或 Anthropic 研究所的观点。Demis Hassabis最近认为，人类正处于 “奇点的山脚下” -- 我们可能距离与人类认知能力相匹配的人工智能系统只有几年的时间。",
-    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+    "summary_updated_at": "2026-12-11T20:12:59+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/news/risk-report-updates": {
     "summary_status": "ready",
@@ -31,7 +48,8 @@
     "summary_en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August.",
     "title_zh": "更新我们8月风险报告中的对齐问题与人工智能研发风险评估",
     "summary_zh": "我们正在发布我们的2026年8月风险报告的两个更新，关于错位和自动化人工智能研发的灾难性风险。2026年8月，我们发布了最新的风险报告，定期评估我们的人工智能系统构成的灾难性风险水平，以及我们正在采取的措施。今天，我们发布了该报告的两个更新，以反映我们最新的内部模型如何改变了我们对错位和自动人工智能研发 (AI R & D) 造成的灾难性风险的评估。1对齐。我们最新的评估是，错位造成的灾难性风险 “低”，但自8月以来有所增加。",
-    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+    "summary_updated_at": "2026-12-11T20:12:59+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
     "summary_status": "ready",
@@ -47,7 +65,8 @@
     "summary_en": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans. Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
     "title_zh": "Claude 二重唱新节奏",
     "summary_zh": "Claude Duet是一个积极主动的工作代理人，没有等待名单就退出了研究预览。它在150国家/地区的Pro，Max，Ultra和Team计划中可用。Claude Duet现已退出研究预览，在150多个国家/地区可用于Pro、Max、Ultra和Team计划，没有等待名单。我们正在努力将其带到欧洲经济区，英国和瑞士。",
-    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+    "summary_updated_at": "2026-12-11T20:12:59+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/multi-agent-governance": {
     "summary_status": "ready",
@@ -253,7 +272,8 @@
     "summary_en": "Find, prove and fix a pull request's bugs on Claude Managed Agents, with a custom tool your code answers deciding each proof. Agents now write most of our code from start to finish, and that has moved the bottleneck to review. Many teams, including ours, now have more code to review than people to review it. Code is finally being produced both fast and at a high quality, but if review stays fully manual, we spend our scarcest resource, our attention, on the step where agents could help the most. Human attention was the bottleneck in coding all along, and we shouldn't rebuild it in review. This notebook builds that review on Claude Managed Agents. A bug hunting agent finds bugs in a pull request, a verifier proves each one with a test, and a patcher fixes it.",
     "title_zh": "使用 Claude 个托管代理解锁代码审查 | Claude 说明书",
     "summary_zh": "在 Claude 托管代理上查找、证明和修复拉取请求的错误，并使用自定义工具来确定每个证明。代理现在从头到尾编写我们的大部分代码，这已经将瓶颈转移到审查。许多团队，包括我们的团队，现在有更多的代码审查比人们审查它。代码最终被快速和高质量地生成，但是如果审查完全是手动的，我们会把我们最稀缺的资源，我们的注意力，花在代理可以提供最大帮助的步骤上。人类的注意力一直是编码的瓶颈，我们不应该在审查中重建它。此笔记本在 Claude 托管代理上构建该审阅。bug搜寻代理在拉取请求中发现bug，验证者通过测试证明每个bug，然后修补程序对其进行修复。",
-    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+    "summary_updated_at": "2026-12-11T20:12:59+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
     "summary_status": "ready",
@@ -684,7 +704,8 @@
     "summary_en": "Build a team of agents that reviews every pull request before it takes up your engineers' scarcest resource, their attention. Each bug must be proven before an agent writes a fix, so reviewers can focus on the problems that cost them the most time and cause the biggest headaches. This notebook builds the team on the Claude Agent SDK. Agents now write most of our code from start to finish, and that has moved the bottleneck to review. Many teams, including ours, now have more code to review than people to review it. Code is finally being produced both fast and at a high quality, but if review stays fully manual, we spend our scarcest resource, our attention, on the step where agents could help the most.",
     "title_zh": "使用 Claude 代理SDK | Claude 说明书解锁代码审查",
     "summary_zh": "建立一个代理团队，在每个拉取请求占用工程师最稀缺的资源 (他们的注意力) 之前对其进行审查。每个bug都必须在代理编写修复程序之前进行验证，以便审阅者可以专注于花费最多时间并引起最大麻烦的问题。此笔记本在 Claude 代理SDK上构建团队。如今，代理们负责从头到尾编写我们大部分的代码，这使得审查环节成为了新的瓶颈。包括我们在内的许多团队，如今待评审的代码量已经超过了负责评审的人力。代码的产出速度和质量终于都得到了提升，但如果代码审查仍完全依赖人工，我们就会把最稀缺的资源——注意力——耗费在那些自动化工具本可发挥最大作用的环节上。",
-    "summary_updated_at": "2026-12-11T20:12:59+08:00"
+    "summary_updated_at": "2026-12-11T20:12:59+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/news/ipo-close": {
     "summary_status": "ready",
@@ -3432,7 +3453,7 @@
     "date_verified": false,
     "date_precision": "day",
     "aliases": [],
-    "sitemap_lastmod": "2026-10-13"
+    "sitemap_lastmod": "2026-12-11"
   },
   "https://www.anthropic.com/news/expanding-support-for-scientists": {
     "title": "Expanding our support for scientists",
@@ -10201,6 +10222,19 @@
     "aliases": [],
     "metadata_checked_at": "2026-10-21T16:07:55+08:00",
     "fetch_status": "ok"
+  },
+  "https://transformer-circuits.pub/2026/december-update/index.html": {
+    "summary_status": "pending",
+    "processed": false,
+    "first_seen_at": "2026-12-12",
+    "source": "transformer_circuits",
+    "title": "Circuits Updates – December 2026",
+    "date": "2026",
+    "metadata_checked_at": "2026-12-12T20:25:06+08:00",
+    "date_precision": "year",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "We report a number of developing ideas on the Anthropic interpretability team, which might be of interest to researchers working actively in this space. Some of these are emerging strands of research where we expect to publish more on in the coming months. Others are minor points we wish to share, since we're unlikely to ever write a paper about them. We'd ask you to treat these results like those of a colleague sharing some thoughts or preliminary experiments for a few minutes at a lab meeting, rather than a mature paper. Earlier this year, we introduced natural language autoencoders (NLAs), a method for generating natural language explanations of a model's activations."
   },
   "https://alignment.anthropic.com/2026/worse-together": {
     "summary_status": "pending",
