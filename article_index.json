@@ -13,7 +13,8 @@
     "summary_en": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
     "title_zh": "让防御者在AI转型中获得优势",
     "summary_zh": "Anthropic 网络安全负责人Michael Moore分享了安全团队现在可以采取的措施，以防御基于AI的攻击，以及为什么他认为AI从长远来看会有利于防御者。",
-    "summary_updated_at": "2026-12-12T20:25:06+08:00"
+    "summary_updated_at": "2026-12-12T20:25:06+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
     "summary_status": "ready",
@@ -10234,7 +10235,8 @@
     "date_precision": "year",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "We report a number of developing ideas on the Anthropic interpretability team, which might be of interest to researchers working actively in this space. Some of these are emerging strands of research where we expect to publish more on in the coming months. Others are minor points we wish to share, since we're unlikely to ever write a paper about them. We'd ask you to treat these results like those of a colleague sharing some thoughts or preliminary experiments for a few minutes at a lab meeting, rather than a mature paper. Earlier this year, we introduced natural language autoencoders (NLAs), a method for generating natural language explanations of a model's activations."
+    "summary_en": "We report a number of developing ideas on the Anthropic interpretability team, which might be of interest to researchers working actively in this space. Some of these are emerging strands of research where we expect to publish more on in the coming months. Others are minor points we wish to share, since we're unlikely to ever write a paper about them. We'd ask you to treat these results like those of a colleague sharing some thoughts or preliminary experiments for a few minutes at a lab meeting, rather than a mature paper. Earlier this year, we introduced natural language autoencoders (NLAs), a method for generating natural language explanations of a model's activations.",
+    "aliases": []
   },
   "https://alignment.anthropic.com/2026/worse-together": {
     "summary_status": "pending",
