@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13",
-  "generated_at_iso": "2026-12-13T18:10:49+08:00",
+  "generated_at": "2026-12-14",
+  "generated_at_iso": "2026-12-14T18:56:24+08:00",
   "lookback_days": 30,
   "digests": [
     {
@@ -653,35 +653,6 @@
           "source": "Red Team",
           "source_key": "red_team",
           "date": "2026-11-16",
-          "date_precision": "day"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "articles": [
-        {
-          "url": "https://claude.com/resources/articles/building-always-on-agents",
-          "title_en": "Building always-on agents",
-          "title_zh": "构建始终开启的代理",
-          "summary_zh": "始终开启的代理无限期运行，决定如何以及何时在多个会话中执行操作。本指南将介绍它们的核心原语以及它们如何组合在一起。",
-          "summary_en": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
-          "summary_status": "ready",
-          "source": "Claude Blog",
-          "source_key": "claude_blog",
-          "date": "2026-11-13",
-          "date_precision": "day"
-        },
-        {
-          "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-          "title_en": "Building strong safety evaluations",
-          "title_zh": "建立强有力的安全评估",
-          "summary_zh": "根据我们自己的经验，设计、运行和报告安全评估的建议。安全评估为我们对人工智能模型做出的一些最重要的决定提供了信息，包括它是否准备好部署，它旁边的保障措施，以及我们下一轮的安全培训和研究应该关注什么。当我们说一个模型 “比它的前辈更安全” 时，我们的意思是它在某人构建的一组evals上得分更高。但是，安全声明仅与背后的评估一样合理，而好的声明很难建立。安全评估衡量模型造成或造成损害的倾向，无论其对请求的响应是否使损害的可能性增加或减少，以及损害的严重程度，而不是衡量特定的能力。",
-          "summary_en": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences. Safety evaluations inform some of the most consequential decisions we make about an AI model, including whether it’s ready to deploy, which safeguards ship alongside it, and what our next round of safety training and research should focus on. When we say a model is “safer than its predecessor,” we mean that it scored better on a set of evals someone built. But a safety claim is only as sound as the eval behind it, and good ones are hard to build. A safety eval measures a model’s propensity to cause or contribute to harm, whether its response to a request makes harm more or less likely, and how severe that harm would be, rather than measuring specific capabilities.",
-          "summary_status": "ready",
-          "source": "Engineering Blog",
-          "source_key": "engineering",
-          "date": "2026-11-13",
           "date_precision": "day"
         }
       ]
@@ -9734,60 +9705,60 @@
   ],
   "health": {
     "status": "ok",
-    "last_success_at": "2026-12-13T18:10:31+08:00",
+    "last_success_at": "2026-12-14T18:56:09+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
         "discovered": 277,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
         "discovered": 227,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 102,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 55,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
         "discovered": 332,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 64,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-13T18:10:31+08:00",
+        "last_success_at": "2026-12-14T18:56:09+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 49,
-      "ready": 49,
+      "total": 47,
+      "ready": 47,
       "pending": 0,
       "failed": 0,
       "ratio": 1.0
