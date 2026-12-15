@@ -1,8 +1,90 @@
 {
-  "generated_at": "2026-12-14",
-  "generated_at_iso": "2026-12-14T18:56:24+08:00",
+  "generated_at": "2026-12-16",
+  "generated_at_iso": "2026-12-16T00:57:35+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-15",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "title_en": "Anthropic Economic Index data release: December 2026",
+          "title_zh": "Anthropic 经济指数数据发布: 2026年12月",
+          "summary_zh": "我们现在每月发布 Anthropic 经济指数数据，因此研究人员，政策制定者和公众可以跟踪AI使用随时间的变化情况。此版本涵盖通过2026年10月的数据。我们于2025年2月推出了 Anthropic 经济指数，以帮助我们了解人工智能如何改变经济。该指数跟踪个人和企业如何跨职业、行业和地区使用 Claude。我们发布基础数据，以便研究人员和政策制定者可以基于我们的发现。从本版本开始，我们将每月发布 Anthropic 经济指数数据。现在，对索引背后的系统的改进使我们能够近乎实时地跟踪使用情况的变化，因此我们可以更频繁地共享更新鲜的数据。我们将继续定期发布完整的 Anthropic 经济指数报告。",
+          "summary_en": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026. We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy. The Index tracks how people and businesses use Claude across occupations, industries, and geographies. We publish the underlying data so researchers and policymakers can build on our findings. Starting with this release, we’ll publish Anthropic Economic Index data monthly. Improvements to the systems behind the Index now let us track usage changes in near-real time, so we can share fresher data more often. We’ll continue to publish full Anthropic Economic Index reports periodically.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-15",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "title_en": "Anthropic Economic Index report: Undercurrents",
+          "title_zh": "Anthropic 经济指数报告: 暗流涌动",
+          "summary_zh": "在美国那些更广泛采用人工智能的行业中，劳动生产率正以更快的速度增长，尽管人工智能很可能并非唯一的影响因素。迄今为止，人工智能尚未对失业率或工资水平产生明显影响，但职业规划和工作内容正在发生变化。Russell legate-yang，Eva Lyubich，Ryan Heller，Maxim Massenkoff，Peter McCrory在本报告中，我们评估了人工智能对经济影响的关键指标。我们的研究发现如下：人工智能的经济效应已初见端倪：个人和企业均报告称，工作性质发生了显著变化。然而，就目前而言，这些影响在很大程度上仍潜藏于水面之下——唯有投资以及可能还有生产率方面有所体现。",
+          "summary_en": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing. Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory In this report, we take stock of key indicators of the economic impacts of AI. We find the following: The economic effects of AI are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface—other than in investment and, likely, productivity.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-15",
+          "date_precision": "day"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "articles": [
+        {
+          "url": "https://claude.com/resources/articles/auto-model-router",
+          "title_en": "Introducing a model router for Claude Enterprise",
+          "title_zh": "介绍用于 Claude 企业的模型路由器",
+          "summary_zh": "统一 Claude 体验的模型路由器将chat和Cowork结合在一起，目前已在 Claude Enterprise的beta版中提供。统一 Claude 体验的模型路由器将chat和Cowork结合在一起，目前已在 Claude Enterprise的beta版中提供。一旦管理员将其打开，“自动” 将成为模型选取器中的默认值。Claude 然后阅读每个新聊天的第一条消息，以选择型号 (Claude Haiku 5.5、 Sonnet 5.5或 Opus 5.5) 和工作量级别。人们使用 Claude 从固定语法到制定战略计划的所有内容，而且并不总是清楚选择哪种模型。",
+          "summary_en": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. A model router for the unified Claude experience , which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level. People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-14",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+          "title_en": "Don't let infrastructure slow down your agent build",
+          "title_zh": "不要让基础架构减慢您的代理构建速度",
+          "summary_zh": "在构建企业AI代理之前要请求的内容: 后端访问、测试数据、MCP网关、代理运行时、可观察性和评估工具。企业代理项目很少会因为代理太难构建而延迟。更常见的情况是，它们在数据、访问和基础架构上被阻止。",
+          "summary_en": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness. Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-14",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/introducing-reseller-program",
+          "title_en": "Introducing the reseller program for the Claude Partner Network",
+          "title_zh": "介绍 Claude 合作伙伴网络的经销商计划",
+          "summary_zh": "Anthropic的专属经销商计划助力企业以本地语言和货币与授权合作伙伴开展合作。企业长期以来一直依赖值得信赖的本地合作伙伴，协助其采用新技术。随着越来越多的企业将人工智能投入生产，他们需要能够带来深厚技术专长的合作伙伴，并在其背后提供强大的支持。今天，我们宣布推出适用于 Claude 合作伙伴网络（在新标签页中打开）的经销商计划。我们在日本和韩国推出了九个初始合作伙伴: 日本的Classmethod，KDDI iret，NEC Corporation，野村研究所和Serverworks; 韩国的三星SDS，LG CNS，Megazone Cloud和SK AX。",
+          "summary_en": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies. Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them. Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab) . We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-14",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/make-widgets",
+          "title_en": "Make your own phone widgets with Claude",
+          "title_zh": "使用 Claude 制作自己的手机小部件",
+          "summary_zh": "您现在可以要求 Claude 为您的iPhone、iPad或Android主屏幕构建自定义小组件。在Pro、Max和Ultra计划的beta版中可用。您现在可以要求 Claude 为您的iPhone、iPad或Android主屏幕构建自定义小组件。小部件在Pro、Max和Ultra计划的beta版中可用。更新 Claude 应用程序以开始使用。",
+          "summary_en": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans. You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-14",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "articles": [
@@ -819,6 +901,13 @@
         "title": "Barclays scales Claude to upgrade operations and improve client experience",
         "desc": "Anthropic 官方新闻与产品公告",
         "date": "2026-10-01",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://www.anthropic.com/news/physical-ai",
+        "title": "Physical AI",
+        "desc": "Anthropic 官方新闻与产品公告",
+        "date": "2026-08-27",
         "date_precision": "day"
       },
       {
@@ -2699,6 +2788,20 @@
       }
     ],
     "anthropic_research": [
+      {
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "title": "Anthropic Economic Index report: Undercurrents",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-15",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+        "title": "Anthropic Economic Index data release: December 2026",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-15",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
         "title": "Understanding the acceleration in AI capabilities",
@@ -5409,6 +5512,34 @@
       }
     ],
     "claude_blog": [
+      {
+        "url": "https://claude.com/resources/articles/make-widgets",
+        "title": "Make your own phone widgets with Claude",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-14",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/introducing-reseller-program",
+        "title": "Introducing the reseller program for the Claude Partner Network",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-14",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "title": "Don't let infrastructure slow down your agent build",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-14",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/auto-model-router",
+        "title": "Introducing a model router for Claude Enterprise",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-14",
+        "date_precision": "day"
+      },
       {
         "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
         "title": "Giving defenders the advantage in the AI transition",
@@ -9705,60 +9836,60 @@
   ],
   "health": {
     "status": "ok",
-    "last_success_at": "2026-12-14T18:56:09+08:00",
+    "last_success_at": "2026-12-16T00:57:04+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
-        "discovered": 277,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "discovered": 278,
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
-        "discovered": 227,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "discovered": 229,
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 102,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 55,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 332,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "discovered": 336,
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 64,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-14T18:56:09+08:00",
+        "last_success_at": "2026-12-16T00:57:04+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 47,
-      "ready": 47,
+      "total": 53,
+      "ready": 53,
       "pending": 0,
       "failed": 0,
       "ratio": 1.0
