@@ -14,7 +14,8 @@
     "summary_en": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing. Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory In this report, we take stock of key indicators of the economic impacts of AI. We find the following: The economic effects of AI are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface—other than in investment and, likely, productivity.",
     "title_zh": "Anthropic 经济指数报告: 暗流涌动",
     "summary_zh": "在美国那些更广泛采用人工智能的行业中，劳动生产率正以更快的速度增长，尽管人工智能很可能并非唯一的影响因素。迄今为止，人工智能尚未对失业率或工资水平产生明显影响，但职业规划和工作内容正在发生变化。Russell legate-yang，Eva Lyubich，Ryan Heller，Maxim Massenkoff，Peter McCrory在本报告中，我们评估了人工智能对经济影响的关键指标。我们的研究发现如下：人工智能的经济效应已初见端倪：个人和企业均报告称，工作性质发生了显著变化。然而，就目前而言，这些影响在很大程度上仍潜藏于水面之下——唯有投资以及可能还有生产率方面有所体现。",
-    "summary_updated_at": "2026-12-16T00:57:04+08:00"
+    "summary_updated_at": "2026-12-16T00:57:04+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
     "summary_status": "ready",
@@ -31,7 +32,58 @@
     "summary_en": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026. We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy. The Index tracks how people and businesses use Claude across occupations, industries, and geographies. We publish the underlying data so researchers and policymakers can build on our findings. Starting with this release, we’ll publish Anthropic Economic Index data monthly. Improvements to the systems behind the Index now let us track usage changes in near-real time, so we can share fresher data more often. We’ll continue to publish full Anthropic Economic Index reports periodically.",
     "title_zh": "Anthropic 经济指数数据发布: 2026年12月",
     "summary_zh": "我们现在每月发布 Anthropic 经济指数数据，因此研究人员，政策制定者和公众可以跟踪AI使用随时间的变化情况。此版本涵盖通过2026年10月的数据。我们于2025年2月推出了 Anthropic 经济指数，以帮助我们了解人工智能如何改变经济。该指数跟踪个人和企业如何跨职业、行业和地区使用 Claude。我们发布基础数据，以便研究人员和政策制定者可以基于我们的发现。从本版本开始，我们将每月发布 Anthropic 经济指数数据。现在，对索引背后的系统的改进使我们能够近乎实时地跟踪使用情况的变化，因此我们可以更频繁地共享更新鲜的数据。我们将继续定期发布完整的 Anthropic 经济指数报告。",
-    "summary_updated_at": "2026-12-16T00:57:04+08:00"
+    "summary_updated_at": "2026-12-16T00:57:04+08:00",
+    "aliases": []
+  },
+  "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-16",
+    "source": "anthropic_news",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "sitemap_lastmod": "2026-12-15",
+    "date": "2026-12-15",
+    "metadata_checked_at": "2026-12-16T18:15:31+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action. As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.",
+    "title_zh": "将独立评估人员嵌入前沿人工智能企业的政策原则",
+    "summary_zh": "将独立评估人员嵌入前沿人工智能公司的法律的七项原则，涵盖访问、独立性、公共报告和政府行动。随着人工智能模型日益强大，公众不应仅仅凭开发者的一面之词就认定这些系统是安全的。6月，我们的政策框架要求对前沿模型进行强制性的独立评估，9月，我们的首席执行官达里奥·阿莫迪 (Dario Amodei) 在此基础上敦促开发人员将评估员嵌入其公司内部，并提供与内部安全人员类似的访问权限。此后，我们已在Anthropic派驻了一支来自METR的团队，并且还在扩大与其他独立评估机构的合作。我们认为，全行业都应强制推行嵌入式评估，并敦促政策制定者在2027年通过相关立法。",
+    "summary_updated_at": "2026-12-16T18:15:31+08:00"
+  },
+  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-16",
+    "source": "anthropic_news",
+    "title": "Disrupting a deceptive recruitment operation",
+    "sitemap_lastmod": "2026-12-15",
+    "date": "2026-12-15",
+    "metadata_checked_at": "2026-12-16T18:15:31+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded. In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible .",
+    "title_zh": "扰乱欺骗性的招聘行动",
+    "summary_zh": "我们的报告详细介绍了 Claude 如何在一次行动中欺骗性地招募外国国民参加俄罗斯对乌克兰的战争，以及我们如何应对。在2026，Anthropic, OpenAI, 和Meta各自发现并中断了我们各自服务的活动，这是欺骗性地招募外国国民以支持俄罗斯对乌克兰的战争的努力的一部分。我们共同分享此案的细节，以帮助其他平台识别其自身服务的类似活动，使政府和民间社会更清楚地了解这些网络的运作方式，并支持尽早发现和破坏未来此类业务所需的协调响应。",
+    "summary_updated_at": "2026-12-16T18:15:31+08:00"
+  },
+  "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-16",
+    "source": "claude_blog",
+    "title": "Making Claude Science easier to use and share",
+    "date": "2026-12-15",
+    "metadata_checked_at": "2026-12-16T18:15:31+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Researchers can now use Claude Science alongside their other projects and tools in Claude. Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there. Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.",
+    "title_zh": "使 Claude 科学更易于使用和共享",
+    "summary_zh": "研究人员现在可以将 Claude Science与 Claude 中的其他项目和工具一起使用。Claude Science正在从独立的应用程序转变为web和桌面的 Claude，其核心功能也随附。搜索科学数据库，在您自己的计算集群上运行数小时的分析和GPU作业，并将原始数据转换为可重复的数据。每个数字都带有制作它的代码，所以你可以检查你是如何到达那里的。迁移到 Claude 还使 Claude 科学 (在新选项卡中打开) 更易于使用。在团队和企业计划中，您现在可以共享您的工作，以便同事可以从您离开的地方继续工作。无需安装单独的软件，设置完成后，您可以从另一台计算机或 Claude 移动应用程序签入长时间运行的分析。",
+    "summary_updated_at": "2026-12-16T18:15:31+08:00"
   },
   "https://claude.com/resources/articles/make-widgets": {
     "summary_status": "ready",
@@ -47,7 +99,8 @@
     "summary_en": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans. You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
     "title_zh": "使用 Claude 制作自己的手机小部件",
     "summary_zh": "您现在可以要求 Claude 为您的iPhone、iPad或Android主屏幕构建自定义小组件。在Pro、Max和Ultra计划的beta版中可用。您现在可以要求 Claude 为您的iPhone、iPad或Android主屏幕构建自定义小组件。小部件在Pro、Max和Ultra计划的beta版中可用。更新 Claude 应用程序以开始使用。",
-    "summary_updated_at": "2026-12-16T00:57:04+08:00"
+    "summary_updated_at": "2026-12-16T00:57:04+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/introducing-reseller-program": {
     "summary_status": "ready",
@@ -63,7 +116,8 @@
     "summary_en": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies. Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them. Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab) . We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.",
     "title_zh": "介绍 Claude 合作伙伴网络的经销商计划",
     "summary_zh": "Anthropic的专属经销商计划助力企业以本地语言和货币与授权合作伙伴开展合作。企业长期以来一直依赖值得信赖的本地合作伙伴，协助其采用新技术。随着越来越多的企业将人工智能投入生产，他们需要能够带来深厚技术专长的合作伙伴，并在其背后提供强大的支持。今天，我们宣布推出适用于 Claude 合作伙伴网络（在新标签页中打开）的经销商计划。我们在日本和韩国推出了九个初始合作伙伴: 日本的Classmethod，KDDI iret，NEC Corporation，野村研究所和Serverworks; 韩国的三星SDS，LG CNS，Megazone Cloud和SK AX。",
-    "summary_updated_at": "2026-12-16T00:57:04+08:00"
+    "summary_updated_at": "2026-12-16T00:57:04+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
     "summary_status": "ready",
@@ -79,7 +133,8 @@
     "summary_en": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness. Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
     "title_zh": "不要让基础架构减慢您的代理构建速度",
     "summary_zh": "在构建企业AI代理之前要请求的内容: 后端访问、测试数据、MCP网关、代理运行时、可观察性和评估工具。企业代理项目很少会因为代理太难构建而延迟。更常见的情况是，它们在数据、访问和基础架构上被阻止。",
-    "summary_updated_at": "2026-12-16T00:57:04+08:00"
+    "summary_updated_at": "2026-12-16T00:57:04+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/auto-model-router": {
     "summary_status": "ready",
@@ -95,7 +150,8 @@
     "summary_en": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. A model router for the unified Claude experience , which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level. People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose.",
     "title_zh": "介绍用于 Claude 企业的模型路由器",
     "summary_zh": "统一 Claude 体验的模型路由器将chat和Cowork结合在一起，目前已在 Claude Enterprise的beta版中提供。统一 Claude 体验的模型路由器将chat和Cowork结合在一起，目前已在 Claude Enterprise的beta版中提供。一旦管理员将其打开，“自动” 将成为模型选取器中的默认值。Claude 然后阅读每个新聊天的第一条消息，以选择型号 (Claude Haiku 5.5、 Sonnet 5.5或 Opus 5.5) 和工作量级别。人们使用 Claude 从固定语法到制定战略计划的所有内容，而且并不总是清楚选择哪种模型。",
-    "summary_updated_at": "2026-12-16T00:57:04+08:00"
+    "summary_updated_at": "2026-12-16T00:57:04+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
     "summary_status": "ready",
@@ -138,7 +194,7 @@
     "first_seen_at": "2026-12-11",
     "source": "anthropic_news",
     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "sitemap_lastmod": "2026-12-11",
+    "sitemap_lastmod": "2026-12-15",
     "date": "2026-12-10",
     "metadata_checked_at": "2026-12-11T20:12:59+08:00",
     "date_precision": "day",
@@ -3552,7 +3608,8 @@
     "date_precision": "day",
     "date_verified": true,
     "fetch_status": "ok",
-    "summary_en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers."
+    "summary_en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
+    "aliases": []
   },
   "https://www.anthropic.com/news/model-hardware-standard-research-preview": {
     "title": "Previewing the Model Hardware Standard",
@@ -3565,7 +3622,7 @@
     "date_verified": false,
     "date_precision": "day",
     "aliases": [],
-    "sitemap_lastmod": "2026-12-14"
+    "sitemap_lastmod": "2026-12-15"
   },
   "https://www.anthropic.com/news/expanding-support-for-scientists": {
     "title": "Expanding our support for scientists",
