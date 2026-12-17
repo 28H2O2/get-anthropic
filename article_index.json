@@ -1,11 +1,92 @@
 {
+  "https://www.anthropic.com/news/model-hardware-standard-arm": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-17",
+    "source": "anthropic_news",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "sitemap_lastmod": "2026-12-16",
+    "date": "2026-12-16",
+    "metadata_checked_at": "2026-12-17T11:26:24+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard. For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS. MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device.",
+    "title_zh": "携手Arm推进模型硬件标准",
+    "summary_zh": "我们正在与Arm和HHMI Janelia合作，以扩大AI代理可以通过模型硬件标准运行的物理设备的范围。在过去的一年中，Anthropic 和HHMI Janelia Research Campus一直在与计算平台公司Arm合作，将模型硬件标准 (MHS) 应用于从传感器到机器人的更广泛的设备。MHS是一项规范，允许人工智能代理安全地操作物理设备。作为MHS的领先联合开发商，Arm还帮助构建了该标准的网络功能，并在硬件和云合作伙伴采用MHS时与其合作。MHS目前处于研究预览阶段，它允许代理通过单个界面控制不同的设备，并为每个设备设置安全限制。",
+    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+  },
+  "https://claude.dev/blog/rethinking-claude-code-best-practices": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-17",
+    "source": "claude_blog",
+    "title": "Rethinking Claude Code best practices / claude.dev Blog",
+    "date": "2026-12-16",
+    "metadata_checked_at": "2026-12-17T11:26:24+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Our best practices moved from the prompt to your setup. Hereâs how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks. Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt ; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup . Models have gotten really good at understanding our intent and running for hours at a time, so now you want to make sure that your long-running sessions run in a secure way and that you end up with high-quality code that passes your own verification. This article is for both you and Claude.",
+    "title_zh": "重新思考 Claude 代码最佳实践/claude.Dev博客",
+    "summary_zh": "我们的最佳实践已从提示转到您的设置。以下是如何设置更安全、有助于保持专注并最终生成通过您各项检查的代码的长时间会话。今年，我们对 Claude 代码的最佳实践发生了很大变化。他们曾经是关于提示的; 你想确保你以正确的方式提示模型，并给它足够的上下文。现在他们更多的是关于你的设置。模型已经非常善于理解我们的意图并一次运行数小时，所以现在您要确保长时间运行的会话以安全的方式运行，并且最终获得通过您自己验证的高质量代码。这篇文章是给你和 Claude 的。",
+    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+  },
+  "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-17",
+    "source": "claude_blog",
+    "title": "How the Claude Code team uses Artifacts",
+    "date": "2026-12-16",
+    "metadata_checked_at": "2026-12-17T11:26:24+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data. Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+    "title_zh": "Claude 代码团队如何使用工件",
+    "summary_zh": "Claude 代码团队如何使用短期或短暂的工件，以及提供持久价值并维护或连接到实时数据的活工件。有些工件在短时间内达到目的，而其他工件则成为团队可以使用的持久工具。这就是 Claude 代码团队告诉他们的方式，并使持久的代码保持最新。",
+    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+  },
+  "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-17",
+    "source": "claude_blog",
+    "title": "Let users sign up and connect to your plugin with their Claude account",
+    "date": "2026-12-16",
+    "metadata_checked_at": "2026-12-17T11:26:24+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Developers can now add Claude as a sign in option for their plugin. Available today in beta. Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage. Claude can suggest a plugin to users at the moment they need it. If they’re new to the product, the sign up step can often be where potential new users fall off. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server.",
+    "title_zh": "让用户注册并连接到您的插件与他们的 Claude 帐户",
+    "summary_zh": "开发人员现在可以添加 Claude 作为其插件的登录选项。今天在beta中可用。从今天开始，用户可以使用其 Claude 帐户注册或登录到支持的插件。插件将 Claude 连接到应用程序和工具。当 Claude 在聊天中建议相关的内容时，例如用于引用来源的研究数据库，新用户通常首先需要一个帐户。现在，他们可以使用他们的 Claude 帐户创建一个，从而可以更轻松地添加需要管理的登录名更少的插件。Claude 可以在用户需要时向他们推荐一个插件。如果他们是产品的新手，注册步骤通常可能是潜在新用户掉下来的地方。为了简化该步骤，开发人员现在可以从其插件的MCP服务器添加 Claude 作为登录选项。",
+    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+  },
+  "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-17",
+    "source": "claude_blog",
+    "title": "Advancing Claude for Microsoft 365",
+    "date": "2026-12-16",
+    "metadata_checked_at": "2026-12-17T11:26:24+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word. Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab) . We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint. Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too formal or too long, and save that feedback for future email drafts. We've added support for recurring meetings as well. Redlining in Word. We wanted to make Claude's edits easier to follow, especially for legal teams working on contracts.",
+    "title_zh": "正在推进 Claude Microsoft 365",
+    "summary_zh": "Claude for Outlook现已普遍适用于所有付费计划，并加入 Claude for Excel、PowerPoint和Word。Claude for Outlook (在新选项卡中打开) 现在可在所有付费计划中普遍使用，加入 Claude for Excel、PowerPoint和Word (在新选项卡中打开)。我们还重新设计了Word中的redlining，并改进了 Claude 在PowerPoint中构建decks的方式。Outlook中的电子邮件和会议。Claude 帮助您查找未读电子邮件和草稿回复。有了这个更新，你可以告诉它，当草稿不符合你的写作风格，例如，如果它太正式或太长，并保存反馈为将来的电子邮件草稿。我们还增加了对定期会议的支持。Word中的Redlining。我们希望使 Claude 的编辑更易于遵循，尤其是对于从事合同工作的法律团队而言。",
+    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+  },
   "https://www.anthropic.com/research/economic-index-december-2026-report": {
     "summary_status": "ready",
     "processed": true,
     "first_seen_at": "2026-12-16",
     "source": "anthropic_research",
     "title": "Anthropic Economic Index report: Undercurrents",
-    "sitemap_lastmod": "2026-12-15",
+    "sitemap_lastmod": "2026-12-16",
     "date": "2026-12-15",
     "metadata_checked_at": "2026-12-16T00:57:04+08:00",
     "date_precision": "day",
@@ -41,7 +122,7 @@
     "first_seen_at": "2026-12-16",
     "source": "anthropic_news",
     "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-    "sitemap_lastmod": "2026-12-15",
+    "sitemap_lastmod": "2026-12-16",
     "date": "2026-12-15",
     "metadata_checked_at": "2026-12-16T18:15:31+08:00",
     "date_precision": "day",
@@ -50,7 +131,8 @@
     "summary_en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action. As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.",
     "title_zh": "将独立评估人员嵌入前沿人工智能企业的政策原则",
     "summary_zh": "将独立评估人员嵌入前沿人工智能公司的法律的七项原则，涵盖访问、独立性、公共报告和政府行动。随着人工智能模型日益强大，公众不应仅仅凭开发者的一面之词就认定这些系统是安全的。6月，我们的政策框架要求对前沿模型进行强制性的独立评估，9月，我们的首席执行官达里奥·阿莫迪 (Dario Amodei) 在此基础上敦促开发人员将评估员嵌入其公司内部，并提供与内部安全人员类似的访问权限。此后，我们已在Anthropic派驻了一支来自METR的团队，并且还在扩大与其他独立评估机构的合作。我们认为，全行业都应强制推行嵌入式评估，并敦促政策制定者在2027年通过相关立法。",
-    "summary_updated_at": "2026-12-16T18:15:31+08:00"
+    "summary_updated_at": "2026-12-16T18:15:31+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
     "summary_status": "ready",
@@ -58,7 +140,7 @@
     "first_seen_at": "2026-12-16",
     "source": "anthropic_news",
     "title": "Disrupting a deceptive recruitment operation",
-    "sitemap_lastmod": "2026-12-15",
+    "sitemap_lastmod": "2026-12-16",
     "date": "2026-12-15",
     "metadata_checked_at": "2026-12-16T18:15:31+08:00",
     "date_precision": "day",
@@ -67,7 +149,8 @@
     "summary_en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded. In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible .",
     "title_zh": "扰乱欺骗性的招聘行动",
     "summary_zh": "我们的报告详细介绍了 Claude 如何在一次行动中欺骗性地招募外国国民参加俄罗斯对乌克兰的战争，以及我们如何应对。在2026，Anthropic, OpenAI, 和Meta各自发现并中断了我们各自服务的活动，这是欺骗性地招募外国国民以支持俄罗斯对乌克兰的战争的努力的一部分。我们共同分享此案的细节，以帮助其他平台识别其自身服务的类似活动，使政府和民间社会更清楚地了解这些网络的运作方式，并支持尽早发现和破坏未来此类业务所需的协调响应。",
-    "summary_updated_at": "2026-12-16T18:15:31+08:00"
+    "summary_updated_at": "2026-12-16T18:15:31+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
     "summary_status": "ready",
@@ -83,7 +166,8 @@
     "summary_en": "Researchers can now use Claude Science alongside their other projects and tools in Claude. Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there. Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.",
     "title_zh": "使 Claude 科学更易于使用和共享",
     "summary_zh": "研究人员现在可以将 Claude Science与 Claude 中的其他项目和工具一起使用。Claude Science正在从独立的应用程序转变为web和桌面的 Claude，其核心功能也随附。搜索科学数据库，在您自己的计算集群上运行数小时的分析和GPU作业，并将原始数据转换为可重复的数据。每个数字都带有制作它的代码，所以你可以检查你是如何到达那里的。迁移到 Claude 还使 Claude 科学 (在新选项卡中打开) 更易于使用。在团队和企业计划中，您现在可以共享您的工作，以便同事可以从您离开的地方继续工作。无需安装单独的软件，设置完成后，您可以从另一台计算机或 Claude 移动应用程序签入长时间运行的分析。",
-    "summary_updated_at": "2026-12-16T18:15:31+08:00"
+    "summary_updated_at": "2026-12-16T18:15:31+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/make-widgets": {
     "summary_status": "ready",
@@ -176,7 +260,7 @@
     "first_seen_at": "2026-12-11",
     "source": "anthropic_research",
     "title": "Understanding the acceleration in AI capabilities",
-    "sitemap_lastmod": "2026-12-10",
+    "sitemap_lastmod": "2026-12-16",
     "date": "2026-12-10",
     "metadata_checked_at": "2026-12-11T20:12:59+08:00",
     "date_precision": "day",
@@ -471,7 +555,7 @@
     "first_seen_at": "2026-12-05",
     "source": "anthropic_research",
     "title": "Measuring model capabilities for pacing the frontier",
-    "sitemap_lastmod": "2026-12-05",
+    "sitemap_lastmod": "2026-12-16",
     "date": "2026-12-04",
     "metadata_checked_at": "2026-12-05T12:38:43+08:00",
     "date_precision": "day",
@@ -3622,7 +3706,7 @@
     "date_verified": false,
     "date_precision": "day",
     "aliases": [],
-    "sitemap_lastmod": "2026-12-15"
+    "sitemap_lastmod": "2026-12-16"
   },
   "https://www.anthropic.com/news/expanding-support-for-scientists": {
     "title": "Expanding our support for scientists",
@@ -16222,5 +16306,16 @@
     "date_verified": false,
     "date_precision": "unknown",
     "aliases": []
+  },
+  "https://claude.com/resources/articles/rss.xml": {
+    "summary_status": "failed",
+    "processed": false,
+    "first_seen_at": "2026-12-17",
+    "source": "claude_blog",
+    "title": "RSS feed",
+    "date": "",
+    "metadata_checked_at": "2026-12-17T11:26:24+08:00",
+    "fetch_status": "failed",
+    "last_error": "正文获取暂时失败"
   }
 }

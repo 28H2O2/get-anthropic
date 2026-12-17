@@ -1,8 +1,73 @@
 {
-  "generated_at": "2026-12-16",
-  "generated_at_iso": "2026-12-16T18:16:00+08:00",
+  "generated_at": "2026-12-17",
+  "generated_at_iso": "2026-12-17T11:26:51+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-16",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "title_en": "Advancing the Model Hardware Standard with Arm",
+          "title_zh": "携手Arm推进模型硬件标准",
+          "summary_zh": "我们正在与Arm和HHMI Janelia合作，以扩大AI代理可以通过模型硬件标准运行的物理设备的范围。在过去的一年中，Anthropic 和HHMI Janelia Research Campus一直在与计算平台公司Arm合作，将模型硬件标准 (MHS) 应用于从传感器到机器人的更广泛的设备。MHS是一项规范，允许人工智能代理安全地操作物理设备。作为MHS的领先联合开发商，Arm还帮助构建了该标准的网络功能，并在硬件和云合作伙伴采用MHS时与其合作。MHS目前处于研究预览阶段，它允许代理通过单个界面控制不同的设备，并为每个设备设置安全限制。",
+          "summary_en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard. For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS. MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device.",
+          "summary_status": "ready",
+          "source": "Anthropic News",
+          "source_key": "anthropic_news",
+          "date": "2026-12-16",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "title_en": "Advancing Claude for Microsoft 365",
+          "title_zh": "正在推进 Claude Microsoft 365",
+          "summary_zh": "Claude for Outlook现已普遍适用于所有付费计划，并加入 Claude for Excel、PowerPoint和Word。Claude for Outlook (在新选项卡中打开) 现在可在所有付费计划中普遍使用，加入 Claude for Excel、PowerPoint和Word (在新选项卡中打开)。我们还重新设计了Word中的redlining，并改进了 Claude 在PowerPoint中构建decks的方式。Outlook中的电子邮件和会议。Claude 帮助您查找未读电子邮件和草稿回复。有了这个更新，你可以告诉它，当草稿不符合你的写作风格，例如，如果它太正式或太长，并保存反馈为将来的电子邮件草稿。我们还增加了对定期会议的支持。Word中的Redlining。我们希望使 Claude 的编辑更易于遵循，尤其是对于从事合同工作的法律团队而言。",
+          "summary_en": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word. Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab) . We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint. Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too formal or too long, and save that feedback for future email drafts. We've added support for recurring meetings as well. Redlining in Word. We wanted to make Claude's edits easier to follow, especially for legal teams working on contracts.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-16",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "title_en": "Let users sign up and connect to your plugin with their Claude account",
+          "title_zh": "让用户注册并连接到您的插件与他们的 Claude 帐户",
+          "summary_zh": "开发人员现在可以添加 Claude 作为其插件的登录选项。今天在beta中可用。从今天开始，用户可以使用其 Claude 帐户注册或登录到支持的插件。插件将 Claude 连接到应用程序和工具。当 Claude 在聊天中建议相关的内容时，例如用于引用来源的研究数据库，新用户通常首先需要一个帐户。现在，他们可以使用他们的 Claude 帐户创建一个，从而可以更轻松地添加需要管理的登录名更少的插件。Claude 可以在用户需要时向他们推荐一个插件。如果他们是产品的新手，注册步骤通常可能是潜在新用户掉下来的地方。为了简化该步骤，开发人员现在可以从其插件的MCP服务器添加 Claude 作为登录选项。",
+          "summary_en": "Developers can now add Claude as a sign in option for their plugin. Available today in beta. Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage. Claude can suggest a plugin to users at the moment they need it. If they’re new to the product, the sign up step can often be where potential new users fall off. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-16",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+          "title_en": "How the Claude Code team uses Artifacts",
+          "title_zh": "Claude 代码团队如何使用工件",
+          "summary_zh": "Claude 代码团队如何使用短期或短暂的工件，以及提供持久价值并维护或连接到实时数据的活工件。有些工件在短时间内达到目的，而其他工件则成为团队可以使用的持久工具。这就是 Claude 代码团队告诉他们的方式，并使持久的代码保持最新。",
+          "summary_en": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data. Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-16",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+          "title_en": "Rethinking Claude Code best practices / claude.dev Blog",
+          "title_zh": "重新思考 Claude 代码最佳实践/claude.Dev博客",
+          "summary_zh": "我们的最佳实践已从提示转到您的设置。以下是如何设置更安全、有助于保持专注并最终生成通过您各项检查的代码的长时间会话。今年，我们对 Claude 代码的最佳实践发生了很大变化。他们曾经是关于提示的; 你想确保你以正确的方式提示模型，并给它足够的上下文。现在他们更多的是关于你的设置。模型已经非常善于理解我们的意图并一次运行数小时，所以现在您要确保长时间运行的会话以安全的方式运行，并且最终获得通过您自己验证的高质量代码。这篇文章是给你和 Claude 的。",
+          "summary_en": "Our best practices moved from the prompt to your setup. Hereâs how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks. Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt ; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup . Models have gotten really good at understanding our intent and running for hours at a time, so now you want to make sure that your long-running sessions run in a secure way and that you end up with high-quality code that passes your own verification. This article is for both you and Claude.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-16",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "articles": [
@@ -747,37 +812,32 @@
       ]
     },
     {
-      "date": "2026-11-16",
+      "date": "",
       "articles": [
         {
-          "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-          "title_en": "How the Claude Code team thinks about verification / claude.dev Blog",
-          "title_zh": "Claude 代码团队如何看待验证/claude.Dev博客",
-          "summary_zh": "端到端，属性和差异测试如何让编码代理使用证据来验证其工作，以及 Claude 代码团队如何使其验证者保持诚实。在 Claude 代码团队中，绝大多数代码 (~ 90%) 由 Claude 编写和审核。在这一规模下，我们如何为一线工作人员配备工具，以便他们能够以证据核实工作成果，就显得尤为重要。验证循环是允许您将更多工作委托给 Claude 的构建块。如果没有它们，您实际上一次只能运行一两个 Claudes，因为您必须自己检查所有内容。有了它们，您可以并行运行数十甚至数百个。那是因为给代理商一种验证其输出的方法是提高质量的有效方法。",
-          "summary_en": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest. On the Claude Code team, the vast majority of our code (~90%) is written and reviewed by Claude . At this scale, how we equip our agents to verify their work with evidence becomes extremely important. Verification loops are the building block that lets you delegate more work to Claude. Without them, you can really only run one or two Claudes at a time, because you have to check everything yourself. With them, you can run dozens or hundreds in parallel. Thatâs because giving agents a way to verify their output is an effective way to improve quality.",
-          "summary_status": "ready",
+          "url": "https://claude.com/resources/articles/rss.xml",
+          "title_en": "RSS feed",
+          "title_zh": "",
+          "summary_zh": "",
+          "summary_en": "",
+          "summary_status": "failed",
           "source": "Claude Blog",
           "source_key": "claude_blog",
-          "date": "2026-11-16",
-          "date_precision": "day"
-        },
-        {
-          "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-          "title_en": "Updating our coordinated vulnerability disclosure policy timelines",
-          "title_zh": "更新我们的协调漏洞披露政策时间表",
-          "summary_zh": "对于严重和严重的问题，我们正在将漏洞披露窗口从90天缩短到30天，对于所有其他问题则缩短到45天。在过去的几个月中，前沿模型在发现漏洞方面变得更好。我们仍然乐观地认为，这将有助于防御者比以往更快地发现和修复漏洞。然而，人工智能改进的速度已经改变了我们对自己的信息披露实践的看法。我们正在将我们的协调漏洞披露 (CVD) 政策中的披露窗口从90天缩短到30天，对于严重和严重问题，将所有其他问题缩短到45天。新的时间表适用于在2027年1月1日时或之后向供应商和维护人员报告的漏洞。",
-          "summary_en": "We’re shortening our vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues. Over the last several months, frontier models have become much better at discovering vulnerabilities . We remain optimistic that this will help defenders find and fix vulnerabilities faster than ever before. However, the speed at which AI is improving has changed how we think about our own disclosure practices. We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues. The new timelines apply to vulnerabilities reported to vendors and maintainers on or after January 1, 2027.",
-          "summary_status": "ready",
-          "source": "Red Team",
-          "source_key": "red_team",
-          "date": "2026-11-16",
-          "date_precision": "day"
+          "date": "",
+          "date_precision": "unknown"
         }
       ]
     }
   ],
   "all_urls": {
     "anthropic_news": [
+      {
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "title": "Advancing the Model Hardware Standard with Arm",
+        "desc": "Anthropic 官方新闻与产品公告",
+        "date": "2026-12-16",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
         "title": "Policy principles for embedding independent evaluators in frontier AI companies",
@@ -5563,6 +5623,34 @@
     ],
     "claude_blog": [
       {
+        "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+        "title": "Rethinking Claude Code best practices / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-16",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+        "title": "How the Claude Code team uses Artifacts",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-16",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+        "title": "Let users sign up and connect to your plugin with their Claude account",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-16",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+        "title": "Advancing Claude for Microsoft 365",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-16",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
         "title": "Making Claude Science easier to use and share",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -7936,6 +8024,13 @@
         "date_precision": "day"
       },
       {
+        "url": "https://claude.com/resources/articles/rss.xml",
+        "title": "RSS feed",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "",
+        "date_precision": "unknown"
+      },
+      {
         "url": "https://claude.com/blog/zero-trust-for-ai-agents",
         "title": "Zero Trust for AI agents",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -9892,64 +9987,64 @@
     }
   ],
   "health": {
-    "status": "ok",
-    "last_success_at": "2026-12-16T18:15:31+08:00",
+    "status": "degraded",
+    "last_success_at": "2026-12-17T11:26:24+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
-        "discovered": 280,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "discovered": 281,
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
         "discovered": 229,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 102,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 55,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 337,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "discovered": 342,
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 64,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-16T18:15:31+08:00",
+        "last_success_at": "2026-12-17T11:26:24+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 56,
-      "ready": 56,
+      "total": 60,
+      "ready": 59,
       "pending": 0,
-      "failed": 0,
-      "ratio": 1.0
+      "failed": 1,
+      "ratio": 0.9833
     }
   }
 }
