@@ -1,8 +1,73 @@
 {
-  "generated_at": "2026-12-17",
-  "generated_at_iso": "2026-12-17T11:26:51+08:00",
+  "generated_at": "2026-12-18",
+  "generated_at_iso": "2026-12-18T10:37:44+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-17",
+      "articles": [
+        {
+          "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+          "title_en": "How T-Mobile uses Claude to reimagine the customer experience",
+          "title_zh": "T-mobile如何使用 Claude 重新构想客户体验",
+          "summary_zh": "T-mobile的工程师使用 Claude 更快地为t-life带来新功能，在几个月内推出t-mix，并更快地找到软件问题的根本原因。从推出新的无线体验到在几分钟内解决复杂的工程挑战，t-mobile正在使用 Claude 来改进其构建技术和提供更好的客户体验的方式。",
+          "summary_en": "T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner. From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-17",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+          "title_en": "How six teams evaluate new models",
+          "title_zh": "六个团队如何评估新模型",
+          "summary_zh": "真正的团队分享从实际工作中构建evals的最佳实践，并在质量和成本之间找到适当的平衡。Optiver，Rogo，Deloitte，Walleye Capital，工厂和Box从实际工作中构建evals，并在质量和成本之间找到适当的平衡。",
+          "summary_en": "Real teams share best practices on building evals from real work and finding the right balance between quality and cost. Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-17",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+          "title_en": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+          "title_zh": "通过Enterprise Frontier保障措施为符合条件的客户提供零数据保留",
+          "summary_zh": "在 Claude 上构建产品的公司现在可以在公共测试版中为符合条件的客户提供企业前沿保障措施的零数据保留。在 Claude 上构建产品的公司现在可以为其符合条件的客户提供零数据保留 (ZDR) 和企业前沿安全措施 (EFS)，目前在公共测试版中可用。您的客户可以在您的产品中使用我们最强大的型号，如 Claude 寓言5.2，并通过ZDR和自动安全监控来帮助检测复杂的误用。我们一直在为100多个客户开发EFS，其中包括四分之一的财富100。此前，EFS ZDR仅涵盖企业内部对 Claude 的使用。Blitzy、Grok Build和Harvey等客户一直在努力将其以私有测试版的形式提供给他们的用户。",
+          "summary_en": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta. Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) , available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse. We've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-17",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/talk-instead-of-type",
+          "title_en": "Talk instead of type with Claude in more apps and languages",
+          "title_zh": "使用 Claude，在更多应用和语言中实现语音交流而非打字",
+          "summary_zh": "在计算机上的几乎任何应用程序中口述，请 Claude 帮助您大声书写和翻译对话。",
+          "summary_en": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-17",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+          "title_en": "The path to an AI-native SDLC: where and how to start",
+          "title_zh": "AI原生SDLC的路径: 从哪里开始以及如何开始",
+          "summary_zh": "如何使用 Claude 代码开始构建AI原生SDLC: 先决条件，然后是设置目标的三个步骤，找到最长的等待时间，并解决一个瓶颈。入门的先决条件和三个步骤: 就目标达成一致，找到最大的瓶颈，并与一个团队一起解决。",
+          "summary_en": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck. The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-17",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "articles": [
@@ -766,47 +831,6 @@
           "source": "Anthropic News",
           "source_key": "anthropic_news",
           "date": "2026-11-18",
-          "date_precision": "day"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "articles": [
-        {
-          "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-          "title_en": "Claude Fable 5.2 solves two open problems in the physics of black holes",
-          "title_zh": "Claude 寓言5.2解决了黑洞物理学中的两个公开问题",
-          "summary_zh": "Claude Fable 5.2已经解决了理论物理学中的两个未解问题。两者都涉及黑洞以及对量子引力理论的探索。现代物理学建立在两大理论框架之上：广义相对论和量子力学。广义相对论描述的是非常大的物体，比如恒星；量子力学则描述的是非常小的物体，例如原子。两者在预测宇宙行为方面都表现出惊人的准确性，但在数学上却互不相容。寻找一种能够将它们统一起来的理论——“量子引力”——是该领域最重要的目标之一。黑洞是一个天然的实验场，因为它们是为数不多的相对论与量子力学都至关重要的领域之一——它们将巨大的质量压缩到极小的空间中。",
-          "summary_en": "Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity. Modern physics rests on two frameworks: general relativity and quantum mechanics. General relativity describes very large things, like stars; quantum mechanics describes very small things, such as atoms. Both are astonishingly good at predicting how the universe behaves, but they’re mathematically incompatible. Finding a theory that unites them—“quantum gravity”—is one of the field’s biggest goals. Black holes are a natural testing ground, because they’re one of the few areas where both relativity and quantum mechanics matter—they pack immense mass into a very small space.",
-          "summary_status": "ready",
-          "source": "Anthropic Research",
-          "source_key": "anthropic_research",
-          "date": "2026-11-17",
-          "date_precision": "day"
-        },
-        {
-          "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-          "title_en": "Linked billing on the Claude Platform",
-          "title_zh": "Claude 平台上的关联账单",
-          "summary_zh": "关联计费现已在 Claude 平台上推出测试版。第三方平台可以让客户在不共享 API 密钥的情况下支付 Claude API 的使用费用。今天，我们将在 Claude 平台上以测试版形式推出关联计费功能。第三方平台（如编码代理和工作流自动化工具）可以让其最终客户为 Claude API 的使用付费，而无需共享 API 密钥。最终客户保留其现有的Anthropic计费方式并自行设定支出限额，而平台则获得一种更简便、更安全的方式来提供Claude。在第三方平台上为 Claude API 的使用付费，通常意味着需要共享一个 API 密钥，该密钥的作用类似于密码：任何持有该密钥的人都可以发起由客户付费的请求，因此平台必须妥善保管该密钥。",
-          "summary_en": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key. Today we're introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude. Paying for Claude API usage on a third-party platform usually means sharing an API key, which works like a password: anyone who has the key can make requests billed to the customer, so the platform has to keep it safe.",
-          "summary_status": "ready",
-          "source": "Claude Blog",
-          "source_key": "claude_blog",
-          "date": "2026-11-17",
-          "date_precision": "day"
-        },
-        {
-          "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
-          "title_en": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests / claude.dev Blog",
-          "title_zh": "使用 “混沌循环” 强化 Claude 文档发布: 数十亿个请求中的60个服务器错误/claude.Dev博客",
-          "summary_zh": "Claude Docs是您、您的团队成员和 Claude 一起工作的文档编辑器。有趣的是，从聊天到 Claude 代码的任何地方的 Claude 会话都可以打开同一个文档，并在您旁边的实时中读取，写入和评论。我们在2026年9月16日上发布了文档。这篇文章介绍的是运行在其底层的服务。在 Claude Docs向公众开放的三周前，它在单个节点上作为概念验证运行，供 Anthropic 内的数千人使用。我们正朝着一个雄心勃勃的发布日期前进，我们自己的估计说，我们会在头几天内看到数百万个文档。我们在9月16日推出。到9月22日，人们已经创建了460万多个文档。",
-          "summary_en": "Claude Docs is a doc editor that you, your teammates, and Claude all work in together. The interesting part is that a Claude session anywhere, from chat to Claude Code, can open the same doc and read, write, and comment in it live, right next to you. We released Docs on September 16, 2026. This post is about the service that runs underneath it. Three weeks before Claude Docs opened to the public, it was running as a proof of concept on a single node, used by a few thousand people inside Anthropic. We were racing toward an ambitious launch date, and our own estimate said we'd see millions of docs within the first few days. We launched on September 16. By September 22, people had created over 4.6 million docs.",
-          "summary_status": "ready",
-          "source": "Claude Blog",
-          "source_key": "claude_blog",
-          "date": "2026-11-17",
           "date_precision": "day"
         }
       ]
@@ -5623,6 +5647,41 @@
     ],
     "claude_blog": [
       {
+        "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+        "title": "The path to an AI-native SDLC: where and how to start",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-17",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/talk-instead-of-type",
+        "title": "Talk instead of type with Claude in more apps and languages",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-17",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+        "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-17",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+        "title": "How six teams evaluate new models",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-17",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+        "title": "How T-Mobile uses Claude to reimagine the customer experience",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-17",
+        "date_precision": "day"
+      },
+      {
         "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
         "title": "Rethinking Claude Code best practices / claude.dev Blog",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -9988,63 +10047,63 @@
   ],
   "health": {
     "status": "degraded",
-    "last_success_at": "2026-12-17T11:26:24+08:00",
+    "last_success_at": "2026-12-18T10:37:15+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
-        "discovered": 281,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "discovered": 280,
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
         "discovered": 229,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 102,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 55,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 342,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "discovered": 347,
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 64,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-17T11:26:24+08:00",
+        "last_success_at": "2026-12-18T10:37:15+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 60,
-      "ready": 59,
+      "total": 62,
+      "ready": 61,
       "pending": 0,
       "failed": 1,
-      "ratio": 0.9833
+      "ratio": 0.9839
     }
   }
 }

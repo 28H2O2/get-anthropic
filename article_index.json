@@ -1,4 +1,84 @@
 {
+  "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-18",
+    "source": "claude_blog",
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "date": "2026-12-17",
+    "metadata_checked_at": "2026-12-18T10:37:15+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck. The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+    "title_zh": "AI原生SDLC的路径: 从哪里开始以及如何开始",
+    "summary_zh": "如何使用 Claude 代码开始构建AI原生SDLC: 先决条件，然后是设置目标的三个步骤，找到最长的等待时间，并解决一个瓶颈。入门的先决条件和三个步骤: 就目标达成一致，找到最大的瓶颈，并与一个团队一起解决。",
+    "summary_updated_at": "2026-12-18T10:37:15+08:00"
+  },
+  "https://claude.com/resources/articles/talk-instead-of-type": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-18",
+    "source": "claude_blog",
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "date": "2026-12-17",
+    "metadata_checked_at": "2026-12-18T10:37:15+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+    "title_zh": "使用 Claude，在更多应用和语言中实现语音交流而非打字",
+    "summary_zh": "在计算机上的几乎任何应用程序中口述，请 Claude 帮助您大声书写和翻译对话。",
+    "summary_updated_at": "2026-12-18T10:37:15+08:00"
+  },
+  "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-18",
+    "source": "claude_blog",
+    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+    "date": "2026-12-17",
+    "metadata_checked_at": "2026-12-18T10:37:15+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta. Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) , available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse. We've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta.",
+    "title_zh": "通过Enterprise Frontier保障措施为符合条件的客户提供零数据保留",
+    "summary_zh": "在 Claude 上构建产品的公司现在可以在公共测试版中为符合条件的客户提供企业前沿保障措施的零数据保留。在 Claude 上构建产品的公司现在可以为其符合条件的客户提供零数据保留 (ZDR) 和企业前沿安全措施 (EFS)，目前在公共测试版中可用。您的客户可以在您的产品中使用我们最强大的型号，如 Claude 寓言5.2，并通过ZDR和自动安全监控来帮助检测复杂的误用。我们一直在为100多个客户开发EFS，其中包括四分之一的财富100。此前，EFS ZDR仅涵盖企业内部对 Claude 的使用。Blitzy、Grok Build和Harvey等客户一直在努力将其以私有测试版的形式提供给他们的用户。",
+    "summary_updated_at": "2026-12-18T10:37:15+08:00"
+  },
+  "https://claude.com/resources/articles/how-teams-evaluate-new-models": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-18",
+    "source": "claude_blog",
+    "title": "How six teams evaluate new models",
+    "date": "2026-12-17",
+    "metadata_checked_at": "2026-12-18T10:37:15+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Real teams share best practices on building evals from real work and finding the right balance between quality and cost. Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+    "title_zh": "六个团队如何评估新模型",
+    "summary_zh": "真正的团队分享从实际工作中构建evals的最佳实践，并在质量和成本之间找到适当的平衡。Optiver，Rogo，Deloitte，Walleye Capital，工厂和Box从实际工作中构建evals，并在质量和成本之间找到适当的平衡。",
+    "summary_updated_at": "2026-12-18T10:37:15+08:00"
+  },
+  "https://claude.com/resources/articles/how-t-mobile-uses-claude": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-18",
+    "source": "claude_blog",
+    "title": "How T-Mobile uses Claude to reimagine the customer experience",
+    "date": "2026-12-17",
+    "metadata_checked_at": "2026-12-18T10:37:15+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner. From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+    "title_zh": "T-mobile如何使用 Claude 重新构想客户体验",
+    "summary_zh": "T-mobile的工程师使用 Claude 更快地为t-life带来新功能，在几个月内推出t-mix，并更快地找到软件问题的根本原因。从推出新的无线体验到在几分钟内解决复杂的工程挑战，t-mobile正在使用 Claude 来改进其构建技术和提供更好的客户体验的方式。",
+    "summary_updated_at": "2026-12-18T10:37:15+08:00"
+  },
   "https://www.anthropic.com/news/model-hardware-standard-arm": {
     "summary_status": "ready",
     "processed": true,
@@ -14,7 +94,8 @@
     "summary_en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard. For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS. MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device.",
     "title_zh": "携手Arm推进模型硬件标准",
     "summary_zh": "我们正在与Arm和HHMI Janelia合作，以扩大AI代理可以通过模型硬件标准运行的物理设备的范围。在过去的一年中，Anthropic 和HHMI Janelia Research Campus一直在与计算平台公司Arm合作，将模型硬件标准 (MHS) 应用于从传感器到机器人的更广泛的设备。MHS是一项规范，允许人工智能代理安全地操作物理设备。作为MHS的领先联合开发商，Arm还帮助构建了该标准的网络功能，并在硬件和云合作伙伴采用MHS时与其合作。MHS目前处于研究预览阶段，它允许代理通过单个界面控制不同的设备，并为每个设备设置安全限制。",
-    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+    "summary_updated_at": "2026-12-17T11:26:24+08:00",
+    "aliases": []
   },
   "https://claude.dev/blog/rethinking-claude-code-best-practices": {
     "summary_status": "ready",
@@ -30,7 +111,8 @@
     "summary_en": "Our best practices moved from the prompt to your setup. Hereâs how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks. Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt ; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup . Models have gotten really good at understanding our intent and running for hours at a time, so now you want to make sure that your long-running sessions run in a secure way and that you end up with high-quality code that passes your own verification. This article is for both you and Claude.",
     "title_zh": "重新思考 Claude 代码最佳实践/claude.Dev博客",
     "summary_zh": "我们的最佳实践已从提示转到您的设置。以下是如何设置更安全、有助于保持专注并最终生成通过您各项检查的代码的长时间会话。今年，我们对 Claude 代码的最佳实践发生了很大变化。他们曾经是关于提示的; 你想确保你以正确的方式提示模型，并给它足够的上下文。现在他们更多的是关于你的设置。模型已经非常善于理解我们的意图并一次运行数小时，所以现在您要确保长时间运行的会话以安全的方式运行，并且最终获得通过您自己验证的高质量代码。这篇文章是给你和 Claude 的。",
-    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+    "summary_updated_at": "2026-12-17T11:26:24+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
     "summary_status": "ready",
@@ -46,7 +128,8 @@
     "summary_en": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data. Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
     "title_zh": "Claude 代码团队如何使用工件",
     "summary_zh": "Claude 代码团队如何使用短期或短暂的工件，以及提供持久价值并维护或连接到实时数据的活工件。有些工件在短时间内达到目的，而其他工件则成为团队可以使用的持久工具。这就是 Claude 代码团队告诉他们的方式，并使持久的代码保持最新。",
-    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+    "summary_updated_at": "2026-12-17T11:26:24+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
     "summary_status": "ready",
@@ -62,7 +145,8 @@
     "summary_en": "Developers can now add Claude as a sign in option for their plugin. Available today in beta. Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage. Claude can suggest a plugin to users at the moment they need it. If they’re new to the product, the sign up step can often be where potential new users fall off. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server.",
     "title_zh": "让用户注册并连接到您的插件与他们的 Claude 帐户",
     "summary_zh": "开发人员现在可以添加 Claude 作为其插件的登录选项。今天在beta中可用。从今天开始，用户可以使用其 Claude 帐户注册或登录到支持的插件。插件将 Claude 连接到应用程序和工具。当 Claude 在聊天中建议相关的内容时，例如用于引用来源的研究数据库，新用户通常首先需要一个帐户。现在，他们可以使用他们的 Claude 帐户创建一个，从而可以更轻松地添加需要管理的登录名更少的插件。Claude 可以在用户需要时向他们推荐一个插件。如果他们是产品的新手，注册步骤通常可能是潜在新用户掉下来的地方。为了简化该步骤，开发人员现在可以从其插件的MCP服务器添加 Claude 作为登录选项。",
-    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+    "summary_updated_at": "2026-12-17T11:26:24+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
     "summary_status": "ready",
@@ -78,7 +162,8 @@
     "summary_en": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word. Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab) . We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint. Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too formal or too long, and save that feedback for future email drafts. We've added support for recurring meetings as well. Redlining in Word. We wanted to make Claude's edits easier to follow, especially for legal teams working on contracts.",
     "title_zh": "正在推进 Claude Microsoft 365",
     "summary_zh": "Claude for Outlook现已普遍适用于所有付费计划，并加入 Claude for Excel、PowerPoint和Word。Claude for Outlook (在新选项卡中打开) 现在可在所有付费计划中普遍使用，加入 Claude for Excel、PowerPoint和Word (在新选项卡中打开)。我们还重新设计了Word中的redlining，并改进了 Claude 在PowerPoint中构建decks的方式。Outlook中的电子邮件和会议。Claude 帮助您查找未读电子邮件和草稿回复。有了这个更新，你可以告诉它，当草稿不符合你的写作风格，例如，如果它太正式或太长，并保存反馈为将来的电子邮件草稿。我们还增加了对定期会议的支持。Word中的Redlining。我们希望使 Claude 的编辑更易于遵循，尤其是对于从事合同工作的法律团队而言。",
-    "summary_updated_at": "2026-12-17T11:26:24+08:00"
+    "summary_updated_at": "2026-12-17T11:26:24+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/economic-index-december-2026-report": {
     "summary_status": "ready",
@@ -1525,7 +1610,7 @@
     "first_seen_at": "2026-11-04",
     "source": "red_team",
     "title": "Progress on provable inference for large language models",
-    "sitemap_lastmod": "2026-11-09",
+    "sitemap_lastmod": "2026-12-17",
     "date": "2026-11-02",
     "metadata_checked_at": "2026-11-04T11:07:00+08:00",
     "date_precision": "day",
@@ -16314,8 +16399,9 @@
     "source": "claude_blog",
     "title": "RSS feed",
     "date": "",
-    "metadata_checked_at": "2026-12-17T11:26:24+08:00",
+    "metadata_checked_at": "2026-12-18T10:37:15+08:00",
     "fetch_status": "failed",
-    "last_error": "正文获取暂时失败"
+    "last_error": "正文获取暂时失败",
+    "aliases": []
   }
 }
