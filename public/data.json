@@ -1,11 +1,76 @@
 {
-  "generated_at": "2026-12-18",
-  "generated_at_iso": "2026-12-18T10:37:44+08:00",
+  "generated_at": "2026-12-19",
+  "generated_at_iso": "2026-12-19T10:30:06+08:00",
   "lookback_days": 30,
   "digests": [
     {
+      "date": "2026-12-18",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "title_en": "Expanding our safeguards on AI research",
+          "title_zh": "扩大我们对人工智能研究的保障措施",
+          "summary_zh": "我们的负责扩展官Sam McCandlish解释了为什么 Anthropic 会阻止我们下一个 Opus 模型的预培训研究，并减慢 Claude 在 LLM 研发方面的改进速度。我们正在扩大针对人工智能研究中使用Claude的保障措施。从我们的下一个 Opus 模型开始，我们将阻止对预训练的研究，预训练是构建大型语言模型的第一阶段 (LLM)。自发布 Claude Fable 5.2以来，我们还对公开发布的模型进行了有针对性的更改，以减缓每个新模型在 LLM 研发方面的改进速度。这两项措施都旨在防止这些模型的发展大大超出该领域 Claude Opus 5.5的能力。我们并不是在阻止所有的人工智能研究。",
+          "summary_en": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development. We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area. We aren’t blocking all AI research.",
+          "summary_status": "ready",
+          "source": "Anthropic News",
+          "source_key": "anthropic_news",
+          "date": "2026-12-18",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+          "title_en": "Morgan Stanley works with Claude",
+          "title_zh": "摩根士丹利与 Claude",
+          "summary_zh": "摩根士丹利 (Morgan Stanley) 与 Anthropic 合作创建了追踪信息和调查异常情况的代理，从而为财务和基金专家提供了更多时间来进行需要他们判断的工作。",
+          "summary_en": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-18",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+          "title_en": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+          "title_zh": "Salesforce的Meir Amiel关于为什么保障措施属于建筑",
+          "summary_zh": "Salesforce的首席信任和基础设施官关于安全领导者在运行frontier AI之前应该问的问题。Salesforce的首席信任和基础设施官致力于保护二十多年的客户信任，以及安全领导者在运行frontier AI之前应该问的问题。",
+          "summary_en": "Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI. Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-18",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+          "title_en": "Seven security projects for defenders to start now",
+          "title_zh": "捍卫者的七个安全项目现在开始",
+          "summary_zh": "Anthropic 网络安全负责人Michael Moore分享了七个长期项目，安全团队现在应该开始加强对人工智能攻击的防范。",
+          "summary_en": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-18",
+          "date_precision": "day"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "articles": [
+        {
+          "url": "https://www.anthropic.com/research/progress-on-flashprove",
+          "title_en": "Progress on FlashProve: New features and improved efficiency",
+          "title_zh": "FlashProve的进展: 新功能和提高的效率",
+          "summary_zh": "FlashProve是我们的开源研究原型，用于证明AI提供者的回复与其所承诺的模型保持一致。此版本新增了更高效的证明器、更长的上下文、架构隐藏功能，并迈出了实现浮点数证明的步骤。Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT),roy Rinberg (Anthropic)，Guy Weissenberg (EPFL) 当你从一个AI模型得到响应时，你想要确信它是由你承诺的模型生成的。",
+          "summary_en": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs. Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL) When you get a response from an AI model, you want to be confident that it was generated by the model you were promised.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-17",
+          "date_precision": "day"
+        },
         {
           "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
           "title_en": "How T-Mobile uses Claude to reimagine the customer experience",
@@ -819,23 +884,6 @@
       ]
     },
     {
-      "date": "2026-11-18",
-      "articles": [
-        {
-          "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-          "title_en": "Anthropic prices initial public offering",
-          "title_zh": "Anthropic 首次公开发行定价",
-          "summary_zh": "Anthropic, PBC 将其 A 类普通股的首次公开发行价定为每股 83 美元。本次发行包括980,000,000股A类普通股，其中956,351,354由 Anthropic 出售，23,648,646由某些出售股东出售。Anthropic 不会从出售股票的股东出售股票中获得任何收益。这些股票预计将于2026年11月19日在纳斯达克全球精选市场开始交易，代码为 “ANT”。预计该发行将于2026年11月20日结束，但须满足惯例成交条件。",
-          "summary_en": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. The shares are expected to begin trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.” The offering is expected to close on November 20, 2026, subject to the satisfaction of customary closing conditions.",
-          "summary_status": "ready",
-          "source": "Anthropic News",
-          "source_key": "anthropic_news",
-          "date": "2026-11-18",
-          "date_precision": "day"
-        }
-      ]
-    },
-    {
       "date": "",
       "articles": [
         {
@@ -855,6 +903,13 @@
   ],
   "all_urls": {
     "anthropic_news": [
+      {
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "title": "Expanding our safeguards on AI research",
+        "desc": "Anthropic 官方新闻与产品公告",
+        "date": "2026-12-18",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
         "title": "Advancing the Model Hardware Standard with Arm",
@@ -2923,6 +2978,13 @@
     ],
     "anthropic_research": [
       {
+        "url": "https://www.anthropic.com/research/progress-on-flashprove",
+        "title": "Progress on FlashProve: New features and improved efficiency",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-17",
+        "date_precision": "day"
+      },
+      {
         "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
         "title": "Anthropic Economic Index report: Undercurrents",
         "desc": "Anthropic 研究论文与技术博客",
@@ -4957,6 +5019,13 @@
         "date_precision": "year"
       },
       {
+        "url": "https://transformer-circuits.pub/2026/birthyears/index.html",
+        "title": "How many neurons does a model use to store someone’s birthday?",
+        "desc": "Transformer 可解释性研究（Anthropic Circuits 团队）",
+        "date": "2026",
+        "date_precision": "year"
+      },
+      {
         "url": "https://transformer-circuits.pub/2025/september-update/index.html",
         "title": "Circuits Updates — September 2025A small update on features and in-context learning.",
         "desc": "Transformer 可解释性研究（Anthropic Circuits 团队）",
@@ -5646,6 +5715,27 @@
       }
     ],
     "claude_blog": [
+      {
+        "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+        "title": "Seven security projects for defenders to start now",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-18",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+        "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-18",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+        "title": "Morgan Stanley works with Claude",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-18",
+        "date_precision": "day"
+      },
       {
         "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
         "title": "The path to an AI-native SDLC: where and how to start",
@@ -10047,63 +10137,63 @@
   ],
   "health": {
     "status": "degraded",
-    "last_success_at": "2026-12-18T10:37:15+08:00",
+    "last_success_at": "2026-12-19T10:29:39+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
-        "discovered": 280,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "discovered": 281,
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
-        "discovered": 229,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "discovered": 230,
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 102,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
-        "discovered": 55,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "discovered": 56,
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 347,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "discovered": 350,
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 64,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-18T10:37:15+08:00",
+        "last_success_at": "2026-12-19T10:29:39+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 62,
-      "ready": 61,
+      "total": 66,
+      "ready": 65,
       "pending": 0,
       "failed": 1,
-      "ratio": 0.9839
+      "ratio": 0.9848
     }
   }
 }
