@@ -1,8 +1,73 @@
 {
-  "generated_at": "2026-12-21",
-  "generated_at_iso": "2026-12-21T10:29:53+08:00",
+  "generated_at": "2026-12-22",
+  "generated_at_iso": "2026-12-22T12:04:40+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-21",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "title_en": "Piloting a speed limit on AI self-improvement",
+          "title_zh": "在AI自我改进中试行速度限制",
+          "summary_zh": "我们从将一款新前沿模型搁置14天、暂停其能力研究中获得了哪些经验教训。在11月30日，我们宣布了朝着使用AI构建更高级AI的 “速度限制” 迈出的一小步。作为试点，我们将采用14天的等待期，在此期间，新的前沿模型可用于安全工作，但不能用于能力研究。我们最近完成了我们的第一个等待期，并分享我们学到的东西。这个试点是更广泛的努力的一部分，让人类在循环中，因为人工智能承担了更多的自身发展。AI模型在AI研发中的能力越强，它们就能越快地构建更好的模型，从而创建一个称为递归自我改进 (RSI) 的反馈循环。",
+          "summary_en": "What we learned from holding a new frontier model back from capabilities research for 14 days. On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned. This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement , or RSI.",
+          "summary_status": "ready",
+          "source": "Anthropic News",
+          "source_key": "anthropic_news",
+          "date": "2026-12-21",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "title_en": "Updating Claude’s constitution",
+          "title_zh": "更新 Claude 的章程",
+          "summary_zh": "我们已经更新了 Claude 的章程，它描述了我们在训练中追求的性格和行为 Claude。今天，我们发布了 Claude 《宪法》的更新版本，它描述了我们在训练 Claude 中所追求的性格和行为。Claude 变得越来越有能力，并且具有更多的自主权，包括在我们无法预料的情况下以及在人类可能并不总是检查的任务上。这使得 Claude 的性格更加重要。我们希望 Claude 提供帮助和诚实，关心所帮助的人，最重要的是要安全和值得信赖。宪法规定了这些标准，并阐明了我们的理由。",
+          "summary_en": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.",
+          "summary_status": "ready",
+          "source": "Anthropic News",
+          "source_key": "anthropic_news",
+          "date": "2026-12-21",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "title_en": "How AI is changing AI research",
+          "title_zh": "人工智能如何改变人工智能研究",
+          "summary_zh": "我们在 Anthropic 分享有关研究工作如何变化的新数据。人类越来越多地充当人工智能代理的管理者，我们的研究领域没有一个是完全自动化的。我们在 Anthropic 上分享了有关AI如何改变AI研究的最新信息。它建立在我们之前关于递归自我改进和人工智能发展速度的帖子中报告的一些指标的基础上，并包括新的数据，这些数据提供了我们工作的更完整的画面。随着人工智能在自身发展中发挥越来越大的作用，公众和政策制定者了解人工智能研究如何变化至关重要。我们很高兴看到 OpenAI 最近分享了有关其内部AI使用情况的类似报告，我们鼓励其他开发人员进行更多公开报告。总而言之，我们的数据表明AI正在加速我们的研究。",
+          "summary_en": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated. We’re sharing an update on how AI is changing AI research at Anthropic. It builds on some of the metrics we’ve reported in our previous posts about recursive self-improvement and the pace of AI development , and includes new data that offers a more complete picture of our work. As AI plays an increasing role in its own development, it’s critical for the public and for policymakers to understand how AI research is changing. We were glad to see OpenAI share similar reports recently of its internal AI usage, and we encourage more public reporting from other developers. In all, our data suggests that AI is speeding up our research.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-21",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://www.anthropic.com/research/aligning-claude",
+          "title_en": "Sharing our current approach to aligning Claude",
+          "title_zh": "分享我们目前调整 Claude 的方法",
+          "summary_zh": "我们正在发布两份关于对齐过程的技术报告。一个概述了我们的对齐训练方法，另一个描述了我们的对齐评估。我们正在发布两份关于对齐过程的技术报告-我们如何训练我们的人工智能模型安全地运行，遵循用户指示，与人类良好协作，并且诚实。我们希望，提高这方面工作的透明度将有助于为公众提供有关对齐，风险评估和行业安全标准的科学讨论。我们的第一份报告概述了截至2026年12月的对齐训练方法。我们在三个主要阶段训练模型: 预训练，监督微调和强化学习。",
+          "summary_en": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations. We’re publishing two technical reports on our process for alignment —how we train our AI models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards. Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-21",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.com/resources/articles/claude-3d-builds",
+          "title_en": "Turn ideas into physical objects with Claude 3D Builds",
+          "title_zh": "使用 Claude 3D构建将想法转化为物理对象",
+          "summary_zh": "今天，我们将推出 Claude 3D构建 (在新选项卡中打开)，这是一种用于使用 Claude 设计3D对象的新型工件。描述您想要制作的东西，例如自定义存储或自行移动的玩具，并 Claude 构建3D模型。使用 Claude细化模型，然后将其导出为3D打印或自行构建。您无需具备任何计算机辅助设计（CAD）经验即可入门。这是对 Claude 如何帮助您设计物理事物的早期了解，它反映了 Claude Opus 5.6和 Sonnet 5.6在视觉推理和空间意识方面的改进。Claude 3D版本今天在 Claude Pro、Max和Ultra计划上提供测试版。",
+          "summary_en": "Today, we’re launching Claude 3D Builds (opens in new tab) , a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started. This is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6. Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-21",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "articles": [
@@ -850,23 +915,6 @@
       ]
     },
     {
-      "date": "2026-11-21",
-      "articles": [
-        {
-          "url": "https://platform.claude.com/cookbook/claude-agent-sdk-pr-review-crew-pr-review-crew",
-          "title_en": "Unblocking Code Review with the Claude Agent SDK | Claude Cookbook",
-          "title_zh": "使用 Claude 代理SDK | Claude 说明书解锁代码审查",
-          "summary_zh": "建立一个代理团队，在每个拉取请求占用工程师最稀缺的资源 (他们的注意力) 之前对其进行审查。每个bug都必须在代理编写修复程序之前进行验证，以便审阅者可以专注于花费最多时间并引起最大麻烦的问题。此笔记本在 Claude 代理SDK上构建团队。如今，代理们负责从头到尾编写我们大部分的代码，这使得审查环节成为了新的瓶颈。包括我们在内的许多团队，如今待评审的代码量已经超过了负责评审的人力。代码的产出速度和质量终于都得到了提升，但如果代码审查仍完全依赖人工，我们就会把最稀缺的资源——注意力——耗费在那些自动化工具本可发挥最大作用的环节上。",
-          "summary_en": "Build a team of agents that reviews every pull request before it takes up your engineers' scarcest resource, their attention. Each bug must be proven before an agent writes a fix, so reviewers can focus on the problems that cost them the most time and cause the biggest headaches. This notebook builds the team on the Claude Agent SDK. Agents now write most of our code from start to finish, and that has moved the bottleneck to review. Many teams, including ours, now have more code to review than people to review it. Code is finally being produced both fast and at a high quality, but if review stays fully manual, we spend our scarcest resource, our attention, on the step where agents could help the most.",
-          "summary_status": "ready",
-          "source": "Claude Cookbook",
-          "source_key": "cookbook",
-          "date": "2026-11-21",
-          "date_precision": "day"
-        }
-      ]
-    },
-    {
       "date": "",
       "articles": [
         {
@@ -886,6 +934,20 @@
   ],
   "all_urls": {
     "anthropic_news": [
+      {
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+        "title": "Updating Claude’s constitution",
+        "desc": "Anthropic 官方新闻与产品公告",
+        "date": "2026-12-21",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "title": "Piloting a speed limit on AI self-improvement",
+        "desc": "Anthropic 官方新闻与产品公告",
+        "date": "2026-12-21",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "title": "Expanding our safeguards on AI research",
@@ -2960,6 +3022,20 @@
       }
     ],
     "anthropic_research": [
+      {
+        "url": "https://www.anthropic.com/research/aligning-claude",
+        "title": "Sharing our current approach to aligning Claude",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-21",
+        "date_precision": "day"
+      },
+      {
+        "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+        "title": "How AI is changing AI research",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-21",
+        "date_precision": "day"
+      },
       {
         "url": "https://www.anthropic.com/research/progress-on-flashprove",
         "title": "Progress on FlashProve: New features and improved efficiency",
@@ -5698,6 +5774,13 @@
       }
     ],
     "claude_blog": [
+      {
+        "url": "https://claude.com/resources/articles/claude-3d-builds",
+        "title": "Turn ideas into physical objects with Claude 3D Builds",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-21",
+        "date_precision": "day"
+      },
       {
         "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
         "title": "Seven security projects for defenders to start now",
@@ -10120,63 +10203,63 @@
   ],
   "health": {
     "status": "degraded",
-    "last_success_at": "2026-12-21T10:29:28+08:00",
+    "last_success_at": "2026-12-22T12:04:12+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
-        "discovered": 281,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "discovered": 283,
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
-        "discovered": 230,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "discovered": 232,
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 102,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 56,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 350,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "discovered": 351,
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
-        "discovered": 64,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "discovered": 24,
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-21T10:29:28+08:00",
+        "last_success_at": "2026-12-22T12:04:12+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 65,
-      "ready": 64,
+      "total": 69,
+      "ready": 68,
       "pending": 0,
       "failed": 1,
-      "ratio": 0.9846
+      "ratio": 0.9855
     }
   }
 }
