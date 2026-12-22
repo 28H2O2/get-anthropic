@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-22",
-  "generated_at_iso": "2026-12-22T12:04:40+08:00",
+  "generated_at_iso": "2026-12-22T18:35:50+08:00",
   "lookback_days": 30,
   "digests": [
     {
@@ -911,23 +911,6 @@
           "source_key": "claude_blog",
           "date": "2026-11-23",
           "date_precision": "day"
-        }
-      ]
-    },
-    {
-      "date": "",
-      "articles": [
-        {
-          "url": "https://claude.com/resources/articles/rss.xml",
-          "title_en": "RSS feed",
-          "title_zh": "",
-          "summary_zh": "",
-          "summary_en": "",
-          "summary_status": "failed",
-          "source": "Claude Blog",
-          "source_key": "claude_blog",
-          "date": "",
-          "date_precision": "unknown"
         }
       ]
     }
@@ -8239,13 +8222,6 @@
         "date_precision": "day"
       },
       {
-        "url": "https://claude.com/resources/articles/rss.xml",
-        "title": "RSS feed",
-        "desc": "Claude 官方博客（面向用户与企业）",
-        "date": "",
-        "date_precision": "unknown"
-      },
-      {
         "url": "https://claude.com/blog/zero-trust-for-ai-agents",
         "title": "Zero Trust for AI agents",
         "desc": "Claude 官方博客（面向用户与企业）",
@@ -10255,11 +10231,11 @@
       }
     },
     "summary_coverage": {
-      "total": 69,
+      "total": 68,
       "ready": 68,
       "pending": 0,
-      "failed": 1,
-      "ratio": 0.9855
+      "failed": 0,
+      "ratio": 1.0
     }
   }
 }

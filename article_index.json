@@ -16581,17 +16581,5 @@
     "date_verified": false,
     "date_precision": "unknown",
     "aliases": []
-  },
-  "https://claude.com/resources/articles/rss.xml": {
-    "summary_status": "failed",
-    "processed": false,
-    "first_seen_at": "2026-12-17",
-    "source": "claude_blog",
-    "title": "RSS feed",
-    "date": "",
-    "metadata_checked_at": "2026-12-22T12:04:12+08:00",
-    "fetch_status": "failed",
-    "last_error": "正文获取暂时失败",
-    "aliases": []
   }
 }

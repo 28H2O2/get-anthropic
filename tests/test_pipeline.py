@@ -36,6 +36,16 @@ class PipelineTests(unittest.TestCase):
         self.assertFalse(common.is_article('https://www.anthropic.com/news/models', 'anthropic_news'))
         self.assertFalse(common.is_article('https://www.anthropic.com/research/team/frontier-red-team', 'anthropic_research'))
 
+    def test_feed_files_are_not_articles(self):
+        for url in ('https://claude.com/resources/articles/rss.xml', 'https://claude.com/resources/articles/rss.xml/', 'https://claude.com/blog/feed.RSS', 'https://claude.com/blog/feed.atom', 'https://claude.dev/blog/feed.json'):
+            self.assertFalse(common.is_article(url, 'claude_blog'), url)
+        for url, source in (('https://www.anthropic.com/news/rss.xml', 'anthropic_news'), ('https://www.anthropic.com/research/feed.xml', 'anthropic_research'), ('https://www.anthropic.com/engineering/rss.xml', 'engineering'), ('https://red.anthropic.com/2026/rss.xml', 'red_team'), ('https://platform.claude.com/cookbook/rss.xml', 'cookbook'), ('https://alignment.anthropic.com/2026/rss.xml', 'alignment')):
+            self.assertFalse(common.is_article(url, source), url)
+        for url in ('https://claude.com/resources/articles/new', 'https://claude.com/blog/some-post', 'https://claude.dev/blog/some-post'):
+            self.assertTrue(common.is_article(url, 'claude_blog'), url)
+        self.assertTrue(common.is_article('https://transformer-circuits.pub/2025/attribution-graphs/methods.html', 'transformer_circuits'))
+        self.assertTrue(common.is_article('https://red.anthropic.com/2025/example/index.html', 'red_team'))
+
     def test_article_metadata_and_clean_body(self):
         html = '''<meta property="article:published_time" content="2025-03-20T00:00:00Z"><link rel="canonical" href="https://www.anthropic.com/research/real"><h1>Real title</h1><article><nav>Navigation</nav><p class="text-caption">Published October 21, 2026</p><p>This is a complete introduction about the real article and its useful technical findings. It contains enough text to identify the article body.</p><aside><p>Related navigation that should never become part of the excerpt even when it is long enough.</p></aside></article>'''
         a = common.extract_article(html, 'https://www.anthropic.com/research/alias')

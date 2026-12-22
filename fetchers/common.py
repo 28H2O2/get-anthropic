@@ -65,9 +65,16 @@ def parse_date(text):
     return ""
 
 
+# Feed and data files (e.g. https://claude.com/resources/articles/rss.xml) share the
+# path shape of article slugs but are never articles. Article pages ending in .html stay valid.
+NON_ARTICLE_EXTENSIONS = (".xml", ".rss", ".atom", ".json")
+
+
 def is_article(url, source):
     p = urlsplit(url)
     path = p.path.rstrip("/")
+    if path.lower().endswith(NON_ARTICLE_EXTENSIONS):
+        return False
     if source in {"anthropic_news", "anthropic_research", "engineering", "red_team"}:
         if p.netloc == "red.anthropic.com" and source == "red_team":
             return bool(re.fullmatch(r"/20\d{2}/[^/]+(?:/index.html)?", path))
