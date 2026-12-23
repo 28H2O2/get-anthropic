@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-22",
-  "generated_at_iso": "2026-12-22T18:37:09+08:00",
+  "generated_at": "2026-12-23",
+  "generated_at_iso": "2026-12-23T11:32:16+08:00",
   "lookback_days": 30,
   "digests": [
+    {
+      "date": "2026-12-22",
+      "articles": [
+        {
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "title_en": "Will Claude discover dark matter? No, but it can help (a lot)",
+          "title_zh": "Claude 会发现暗物质吗？不，但它可以帮助 (很多)",
+          "summary_zh": "在这篇客座文章中，加州大学伯克利分校的理论粒子物理学教授Ben Safdi专注于理解暗物质的微观性质，他分享了他和他的合作者如何使用 Claude 通过开发Cal Axion LC (CAL) 实验来加速发现暗物质的过程。当你想到生命的基石时，暗物质可能不是首先想到的，但也许它应该是。没有暗物质，就没有足够的引力将形成星系，恒星，行星以及最终我们的物质聚集在一起。",
+          "summary_en": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment. When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us.",
+          "summary_status": "ready",
+          "source": "Anthropic Research",
+          "source_key": "anthropic_research",
+          "date": "2026-12-22",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "title_en": "OSS Scanner: Early results and updates",
+          "title_zh": "OSS Scanner: 早期结果和更新",
+          "summary_zh": "OSS Scanner是我们的免费选择工具，用于查找开源项目中的漏洞并建议补丁。我们分享了有关补丁速度、准确性和补丁质量的早期结果，并引入了新功能，包括GitHub安全咨询报告和依赖项警报。10月，我们发布了OSS Scanner，这是一个免费的选择加入工具，它使用我们最有能力的模型来查找开源项目中的漏洞并建议补丁。从那时起，594个项目已经注册，他们的维护人员已经修补了21,337扫描仪报告的问题。Claude Mythos Preview显示，模型现在可以发现和利用复杂的漏洞链。从那以后，我们也看到了模型在编写高质量补丁方面的改进。",
+          "summary_en": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts. In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues. Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too.",
+          "summary_status": "ready",
+          "source": "Red Team",
+          "source_key": "red_team",
+          "date": "2026-12-22",
+          "date_precision": "day"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "articles": [
@@ -60,6 +89,18 @@
           "title_zh": "使用 Claude 3D构建将想法转化为物理对象",
           "summary_zh": "今天，我们将推出 Claude 3D构建 (在新选项卡中打开)，这是一种用于使用 Claude 设计3D对象的新型工件。描述您想要制作的东西，例如自定义存储或自行移动的玩具，并 Claude 构建3D模型。使用 Claude细化模型，然后将其导出为3D打印或自行构建。您无需具备任何计算机辅助设计（CAD）经验即可入门。这是对 Claude 如何帮助您设计物理事物的早期了解，它反映了 Claude Opus 5.6和 Sonnet 5.6在视觉推理和空间意识方面的改进。Claude 3D版本今天在 Claude Pro、Max和Ultra计划上提供测试版。",
           "summary_en": "Today, we’re launching Claude 3D Builds (opens in new tab) , a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started. This is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6. Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.",
+          "summary_status": "ready",
+          "source": "Claude Blog",
+          "source_key": "claude_blog",
+          "date": "2026-12-21",
+          "date_precision": "day"
+        },
+        {
+          "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+          "title_en": "Getting the most out of Opus 5.6 / claude.dev Blog",
+          "title_zh": "充分利用 Opus 5.6/claude.Dev博客",
+          "summary_zh": "如何处理 Opus 5.6更大的工作，从图纸和屏幕截图中工作，并保持长期运行。我们刚刚推出 Opus 5.6!这是我们最新的 Opus 型号，在使用 Opus 5.5后，我很快就注意到了差异。它能更可靠地识别图纸和截图，在处理视觉内容（3D场景、动画、游戏）方面也强得多，而且使用鼠标时更加精准。例如，我们让这两个模型分别制作一段关于恐龙的短视频。Opus 5.5的视频相当不错，直到你注意到恐龙。Opus 5.6使眼睑皱缩，角伤痕累累。鳞片有令人信服的深度，上面树枝上斑驳的阳光落在它的背上，就像在路径上一样。",
+          "summary_en": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check. We just launched Opus 5.6! It's our newest Opus model, and after using Opus 5.5, I've noticed the difference pretty quickly. It can read drawings and screenshots more reliably, it's much better at anything visual (3D scenes, animation, games), and it's more precise with a mouse. As an example, we asked both models to make a short video of a dinosaur. Opus 5.5's video is pretty good, until you notice the dinosaur. Opus 5.6 made the eyelids crinkled and the horns scarred. The scales have convincing depth, and the dappled sunlight from the branches above falls on its back the same way it does on the path.",
           "summary_status": "ready",
           "source": "Claude Blog",
           "source_key": "claude_blog",
@@ -3006,6 +3047,13 @@
     ],
     "anthropic_research": [
       {
+        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+        "desc": "Anthropic 研究论文与技术博客",
+        "date": "2026-12-22",
+        "date_precision": "day"
+      },
+      {
         "url": "https://www.anthropic.com/research/aligning-claude",
         "title": "Sharing our current approach to aligning Claude",
         "desc": "Anthropic 研究论文与技术博客",
@@ -5385,6 +5433,13 @@
     ],
     "red_team": [
       {
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "title": "OSS Scanner: Early results and updates",
+        "desc": "Anthropic 红队安全研究（red.anthropic.com）",
+        "date": "2026-12-22",
+        "date_precision": "day"
+      },
+      {
         "url": "https://www.anthropic.com/research/honeytokens",
         "title": "Containing AI agents with honeytokens",
         "desc": "Anthropic 红队安全研究（red.anthropic.com）",
@@ -5757,6 +5812,13 @@
       }
     ],
     "claude_blog": [
+      {
+        "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+        "title": "Getting the most out of Opus 5.6 / claude.dev Blog",
+        "desc": "Claude 官方博客（面向用户与企业）",
+        "date": "2026-12-21",
+        "date_precision": "day"
+      },
       {
         "url": "https://claude.com/resources/articles/claude-3d-builds",
         "title": "Turn ideas into physical objects with Claude 3D Builds",
@@ -10179,60 +10241,60 @@
   ],
   "health": {
     "status": "ok",
-    "last_success_at": "2026-12-22T18:36:45+08:00",
+    "last_success_at": "2026-12-23T11:31:45+08:00",
     "sources": {
       "anthropic_news": {
         "status": "ok",
         "discovered": 283,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "anthropic_research": {
         "status": "ok",
-        "discovered": 232,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "discovered": 234,
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://www.anthropic.com/sitemap.xml"
       },
       "cookbook": {
         "status": "ok",
         "discovered": 102,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://platform.claude.com/cookbook"
       },
       "transformer_circuits": {
         "status": "ok",
         "discovered": 56,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://transformer-circuits.pub/"
       },
       "red_team": {
         "status": "ok",
         "discovered": 25,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://www.anthropic.com/research/team/frontier-red-team"
       },
       "claude_blog": {
         "status": "ok",
-        "discovered": 350,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "discovered": 351,
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://claude.com/resources/articles"
       },
       "alignment": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://alignment.anthropic.com/"
       },
       "engineering": {
         "status": "ok",
         "discovered": 24,
-        "last_success_at": "2026-12-22T18:36:45+08:00",
+        "last_success_at": "2026-12-23T11:31:45+08:00",
         "url": "https://www.anthropic.com/engineering"
       }
     },
     "summary_coverage": {
-      "total": 68,
-      "ready": 68,
+      "total": 71,
+      "ready": 71,
       "pending": 0,
       "failed": 0,
       "ratio": 1.0
