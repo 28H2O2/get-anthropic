@@ -1,4 +1,21 @@
 {
+  "https://www.anthropic.com/research/tools-for-a-golden-library": {
+    "summary_status": "ready",
+    "processed": true,
+    "first_seen_at": "2026-12-24",
+    "source": "anthropic_research",
+    "title": "Tools for building a golden library for all of mathematics",
+    "sitemap_lastmod": "2026-12-23",
+    "date": "2026-12-23",
+    "metadata_checked_at": "2026-12-24T11:36:31+08:00",
+    "date_precision": "day",
+    "date_verified": true,
+    "fetch_status": "ok",
+    "summary_en": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians. Like many mathematicians, I’ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation. My excitement over the progress it represents is tempered by concerns about the level of rigor, the lack of refereeing, and questions about originality, reusability, and comprehensibility.",
+    "title_zh": "为所有数学构建黄金库的工具",
+    "summary_zh": "我们的工程师一直与数学家合作，利用Lean语言对量子拓扑的现状进行形式化表述。在一篇客座文章中，量子拓扑学家大卫·乔丹 (David Jordan) 讨论了如何建立这个图书馆，以及他希望它如何帮助数学家。和许多数学家一样，我怀着既惊叹又担忧的心情，关注着近期人工智能生成数学的迅猛发展。我对它所代表的进步的兴奋被对严谨程度的担忧所缓和，缺乏裁判，以及对原创性、可重用性和可理解性的质疑。",
+    "summary_updated_at": "2026-12-24T11:36:31+08:00"
+  },
   "https://www.anthropic.com/research/will-claude-discover-dark-matter": {
     "summary_status": "ready",
     "processed": true,
@@ -14,7 +31,8 @@
     "summary_en": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment. When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us.",
     "title_zh": "Claude 会发现暗物质吗？不，但它可以帮助 (很多)",
     "summary_zh": "在这篇客座文章中，加州大学伯克利分校的理论粒子物理学教授Ben Safdi专注于理解暗物质的微观性质，他分享了他和他的合作者如何使用 Claude 通过开发Cal Axion LC (CAL) 实验来加速发现暗物质的过程。当你想到生命的基石时，暗物质可能不是首先想到的，但也许它应该是。没有暗物质，就没有足够的引力将形成星系，恒星，行星以及最终我们的物质聚集在一起。",
-    "summary_updated_at": "2026-12-23T11:31:45+08:00"
+    "summary_updated_at": "2026-12-23T11:31:45+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/oss-scanner-dec-2026": {
     "summary_status": "ready",
@@ -22,7 +40,7 @@
     "first_seen_at": "2026-12-23",
     "source": "red_team",
     "title": "OSS Scanner: Early results and updates",
-    "sitemap_lastmod": "2026-12-22",
+    "sitemap_lastmod": "2026-12-23",
     "date": "2026-12-22",
     "metadata_checked_at": "2026-12-23T11:31:45+08:00",
     "date_precision": "day",
@@ -31,7 +49,8 @@
     "summary_en": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts. In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues. Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too.",
     "title_zh": "OSS Scanner: 早期结果和更新",
     "summary_zh": "OSS Scanner是我们的免费选择工具，用于查找开源项目中的漏洞并建议补丁。我们分享了有关补丁速度、准确性和补丁质量的早期结果，并引入了新功能，包括GitHub安全咨询报告和依赖项警报。10月，我们发布了OSS Scanner，这是一个免费的选择加入工具，它使用我们最有能力的模型来查找开源项目中的漏洞并建议补丁。从那时起，594个项目已经注册，他们的维护人员已经修补了21,337扫描仪报告的问题。Claude Mythos Preview显示，模型现在可以发现和利用复杂的漏洞链。从那以后，我们也看到了模型在编写高质量补丁方面的改进。",
-    "summary_updated_at": "2026-12-23T11:31:45+08:00"
+    "summary_updated_at": "2026-12-23T11:31:45+08:00",
+    "aliases": []
   },
   "https://www.anthropic.com/research/aligning-claude": {
     "summary_status": "ready",
@@ -119,7 +138,8 @@
     "summary_en": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check. We just launched Opus 5.6! It's our newest Opus model, and after using Opus 5.5, I've noticed the difference pretty quickly. It can read drawings and screenshots more reliably, it's much better at anything visual (3D scenes, animation, games), and it's more precise with a mouse. As an example, we asked both models to make a short video of a dinosaur. Opus 5.5's video is pretty good, until you notice the dinosaur. Opus 5.6 made the eyelids crinkled and the horns scarred. The scales have convincing depth, and the dappled sunlight from the branches above falls on its back the same way it does on the path.",
     "title_zh": "充分利用 Opus 5.6/claude.Dev博客",
     "summary_zh": "如何处理 Opus 5.6更大的工作，从图纸和屏幕截图中工作，并保持长期运行。我们刚刚推出 Opus 5.6!这是我们最新的 Opus 型号，在使用 Opus 5.5后，我很快就注意到了差异。它能更可靠地识别图纸和截图，在处理视觉内容（3D场景、动画、游戏）方面也强得多，而且使用鼠标时更加精准。例如，我们让这两个模型分别制作一段关于恐龙的短视频。Opus 5.5的视频相当不错，直到你注意到恐龙。Opus 5.6使眼睑皱缩，角伤痕累累。鳞片有令人信服的深度，上面树枝上斑驳的阳光落在它的背上，就像在路径上一样。",
-    "summary_updated_at": "2026-12-23T11:31:45+08:00"
+    "summary_updated_at": "2026-12-23T11:31:45+08:00",
+    "aliases": []
   },
   "https://claude.com/resources/articles/claude-3d-builds": {
     "summary_status": "ready",
